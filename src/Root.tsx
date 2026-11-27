@@ -10,6 +10,11 @@ import { ScamDetectionReel, DURATION as SCAM_DURATION } from "./reels/ScamDetect
 import { DrsHawkeyeReel, DURATION as DRS_DURATION } from "./reels/DrsHawkeyeReel";
 import { Rag3DReel, DURATION as RAG3D_DURATION } from "./reels/Rag3DReel";
 import { UltraEdgeReel, DURATION as ULTRAEDGE_DURATION } from "./reels/UltraEdgeReel";
+import { OtpCrackReel, DURATION as OTP_DURATION } from "./reels/OtpCrackReel";
+import { BlurryReel, DURATION as BLURRY_DURATION } from "./reels/BlurryReel";
+import { PhoneSpringReel, DURATION as SPRING_DURATION } from "./reels/PhoneSpringReel";
+import { SimCover, SimCoverSpec } from "./kit/sim/SimCover";
+import SIM_COVERS from "./reels/sim-covers.json";
 import { OutroPreview, OUTRO_DURATION } from "./kit/Outro";
 import { calculateSfxTrackMetadata, SfxTrack } from "./kit/SfxTrack";
 import { CoverSpec, GridPreview, gridPreviewHeight, ReelCover, ReelCoverGrid } from "./kit/ReelCover";
@@ -83,6 +88,14 @@ export const RemotionRoot: React.FC = () => {
         </React.Fragment>
       ))}
       <Composition id="GridPreview" component={GridPreview} durationInFrames={1} fps={30} width={1080} height={gridPreviewHeight(COVER_ITEMS.length)} defaultProps={{ items: COVER_ITEMS }} />
+      {/* No-voiceover 8-bit sim reels (src/kit/sim/, pixel-sim-reel skill). */}
+      <Composition id="OtpCrackReel" component={OtpCrackReel} durationInFrames={OTP_DURATION} defaultProps={{ hideCaptions: false }} {...REEL} />
+      <Composition id="BlurryReel" component={BlurryReel} durationInFrames={BLURRY_DURATION} defaultProps={{ hideCaptions: false }} {...REEL} />
+      <Composition id="PhoneSpringReel" component={PhoneSpringReel} durationInFrames={SPRING_DURATION} defaultProps={{ hideCaptions: false }} {...REEL} />
+      {/* Sim reel covers (src/reels/sim-covers.json; npm run sim-publish -- <slug>). */}
+      {Object.entries(SIM_COVERS as Record<string, SimCoverSpec>).map(([slug, spec]) => (
+        <Composition key={slug} id={`SimCover-${slug}`} component={SimCover} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{ slug, spec }} />
+      ))}
       {/* New reels from the hinglish-explainer-reel skill are registered here. */}
     </>
   );

@@ -8,3 +8,6 @@ out
 
 # Final rendered reels (large binaries)
 renders
+
+# Sim reel intermediate audio (regenerate with npm run sim-audio -- <slug>)
+public/*/soundtrack.raw.wav
