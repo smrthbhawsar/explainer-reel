@@ -1,0 +1,297 @@
+{
+ "fps": 30,
+ "duration": 113.499,
+ "frames": 3405,
+ "cues": {
+  "door": {
+   "t": 0.0,
+   "frame": 0,
+   "matched": true,
+   "word": "लिफ़्ट"
+  },
+  "hello": {
+   "t": 3.66,
+   "frame": 110,
+   "matched": true,
+   "word": "हैलो?"
+  },
+  "floor3": {
+   "t": 6.08,
+   "frame": 182,
+   "matched": true,
+   "word": "फ़्लोर"
+  },
+  "cut": {
+   "t": 6.54,
+   "frame": 196,
+   "matched": true,
+   "word": "कॉल"
+  },
+  "twosec": {
+   "t": 9.66,
+   "frame": 290,
+   "matched": true,
+   "word": "दो"
+  },
+  "tower": {
+   "t": 16.1,
+   "frame": 483,
+   "matched": true,
+   "word": "टावर"
+  },
+  "whatsapp": {
+   "t": 20.38,
+   "frame": 611,
+   "matched": "snapped",
+   "word": "WhatsApp,"
+  },
+  "question": {
+   "t": 23.34,
+   "frame": 700,
+   "matched": true,
+   "word": "तुम"
+  },
+  "steel": {
+   "t": 28.64,
+   "frame": 859,
+   "matched": true,
+   "word": "स्टील"
+  },
+  "bounce": {
+   "t": 31.78,
+   "frame": 953,
+   "matched": true,
+   "word": "अटक"
+  },
+  "faraday": {
+   "t": 33.58,
+   "frame": 1007,
+   "matched": "snapped",
+   "word": "Faraday"
+  },
+  "towerloud": {
+   "t": 36.82,
+   "frame": 1105,
+   "matched": true,
+   "word": "टावर"
+  },
+  "watt": {
+   "t": 40.22,
+   "frame": 1207,
+   "matched": "snapped",
+   "word": "ज़ीरो"
+  },
+  "down": {
+   "t": 41.62,
+   "frame": 1249,
+   "matched": true,
+   "word": "मम्मी"
+  },
+  "uplink": {
+   "t": 43.98,
+   "frame": 1319,
+   "matched": true,
+   "word": "तुम्हारी"
+  },
+  "design": {
+   "t": 46.4,
+   "frame": 1392,
+   "matched": true,
+   "word": "कॉल"
+  },
+  "opt1": {
+   "t": 49.46,
+   "frame": 1484,
+   "matched": true,
+   "word": "हर"
+  },
+  "opt2": {
+   "t": 53.8,
+   "frame": 1614,
+   "matched": true,
+   "word": "ख़ाली"
+  },
+  "hello2": {
+   "t": 58.16,
+   "frame": 1745,
+   "matched": true,
+   "word": "दो"
+  },
+  "count": {
+   "t": 62.4,
+   "frame": 1872,
+   "matched": true,
+   "word": "लगातार"
+  },
+  "timer": {
+   "t": 64.64,
+   "frame": 1939,
+   "matched": true,
+   "word": "टाइमर"
+  },
+  "recover": {
+   "t": 66.12,
+   "frame": 1984,
+   "matched": true,
+   "word": "लौट"
+  },
+  "fail": {
+   "t": 69.36,
+   "frame": 2081,
+   "matched": true,
+   "word": "लिंक"
+  },
+  "rlf": {
+   "t": 71.3,
+   "frame": 2139,
+   "matched": "snapped",
+   "word": "radio"
+  },
+  "reconnect": {
+   "t": 74.94,
+   "frame": 2248,
+   "matched": true,
+   "word": "नया"
+  },
+  "doorsopen": {
+   "t": 77.76,
+   "frame": 2333,
+   "matched": true,
+   "word": "खुला,"
+  },
+  "saved": {
+   "t": 78.62,
+   "frame": 2359,
+   "matched": true,
+   "word": "बच"
+  },
+  "apps": {
+   "t": 79.9,
+   "frame": 2397,
+   "matched": false,
+   "word": "WhatsApp"
+  },
+  "ping": {
+   "t": 83.94,
+   "frame": 2518,
+   "matched": true,
+   "word": "छोटा"
+  },
+  "timeout": {
+   "t": 86.76,
+   "frame": 2603,
+   "matched": "snapped",
+   "word": "timeout"
+  },
+  "offline": {
+   "t": 88.01,
+   "frame": 2640,
+   "matched": false,
+   "word": "offline."
+  },
+  "heartbeat": {
+   "t": 89.72,
+   "frame": 2692,
+   "matched": "snapped",
+   "word": "heartbeat."
+  },
+  "lastsec": {
+   "t": 94.2,
+   "frame": 2826,
+   "matched": true,
+   "word": "आख़िरी"
+  },
+  "tips": {
+   "t": 100.28,
+   "frame": 3008,
+   "matched": true,
+   "word": "पाँच"
+  },
+  "keyword": {
+   "t": 103.54,
+   "frame": 3106,
+   "matched": "snapped",
+   "word": "SIGNAL."
+  },
+  "share": {
+   "t": 105.78,
+   "frame": 3173,
+   "matched": true,
+   "word": "उस"
+  },
+  "brand": {
+   "t": 109.12,
+   "frame": 3274,
+   "matched": true,
+   "word": "This"
+  }
+ },
+ "beats": {
+  "b1": {
+   "t": 0.0,
+   "frame": 0,
+   "matched": true,
+   "word": "लिफ़्ट"
+  },
+  "b2": {
+   "t": 12.82,
+   "frame": 385,
+   "matched": true,
+   "word": "सबको"
+  },
+  "b3": {
+   "t": 25.34,
+   "frame": 760,
+   "matched": true,
+   "word": "पहले,"
+  },
+  "b5": {
+   "t": 34.34,
+   "frame": 1030,
+   "matched": true,
+   "word": "और"
+  },
+  "b6": {
+   "t": 45.56,
+   "frame": 1367,
+   "matched": true,
+   "word": "तो"
+  },
+  "b7": {
+   "t": 55.28,
+   "frame": 1658,
+   "matched": true,
+   "word": "इसलिए"
+  },
+  "b8": {
+   "t": 72.56,
+   "frame": 2177,
+   "matched": true,
+   "word": "पर"
+  },
+  "b10": {
+   "t": 79.42,
+   "frame": 2383,
+   "matched": true,
+   "word": "और"
+  },
+  "b11": {
+   "t": 90.3,
+   "frame": 2709,
+   "matched": true,
+   "word": "अगली"
+  },
+  "b12": {
+   "t": 96.88,
+   "frame": 2906,
+   "matched": true,
+   "word": "और"
+  },
+  "sign": {
+   "t": 109.12,
+   "frame": 3274,
+   "matched": true,
+   "word": "This"
+  }
+ }
+}

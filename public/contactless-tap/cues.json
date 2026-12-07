@@ -1,0 +1,288 @@
+{
+ "fps": 30,
+ "duration": 70.874,
+ "frames": 2127,
+ "cues": {
+  "tap": {
+   "t": 0.0,
+   "frame": 0,
+   "matched": true,
+   "word": "ये"
+  },
+  "nopin": {
+   "t": 0.79,
+   "frame": 24,
+   "matched": true,
+   "word": "PIN",
+   "manual": true
+  },
+  "fivek": {
+   "t": 1.28,
+   "frame": 38,
+   "matched": true,
+   "word": "पाँच"
+  },
+  "metro": {
+   "t": 3.7,
+   "frame": 111,
+   "matched": true,
+   "word": "मेट्रो"
+  },
+  "pocket": {
+   "t": 5.0,
+   "frame": 150,
+   "matched": true,
+   "word": "जेब"
+  },
+  "wait": {
+   "t": 6.54,
+   "frame": 196,
+   "matched": true,
+   "word": "पर"
+  },
+  "locks": {
+   "t": 9.5,
+   "frame": 285,
+   "matched": true,
+   "word": "चार"
+  },
+  "lock1": {
+   "t": 11.22,
+   "frame": 337,
+   "matched": true,
+   "word": "पहला"
+  },
+  "nobattery": {
+   "t": 12.64,
+   "frame": 379,
+   "matched": true,
+   "word": "ना"
+  },
+  "coil": {
+   "t": 15.1,
+   "frame": 453,
+   "matched": true,
+   "word": "ताँबे",
+   "manual": true
+  },
+  "field": {
+   "t": 17.41,
+   "frame": 522,
+   "matched": true,
+   "word": "magnetic",
+   "manual": true
+  },
+  "chipon": {
+   "t": 19.92,
+   "frame": 598,
+   "matched": true,
+   "word": "चिप"
+  },
+  "term1": {
+   "t": 22.28,
+   "frame": 668,
+   "matched": true,
+   "word": "inductive",
+   "manual": true
+  },
+  "fourcm": {
+   "t": 24.5,
+   "frame": 735,
+   "matched": true,
+   "word": "चार",
+   "manual": true
+  },
+  "stick": {
+   "t": 27.08,
+   "frame": 812,
+   "matched": true,
+   "word": "जेब"
+  },
+  "lock2": {
+   "t": 28.54,
+   "frame": 856,
+   "matched": true,
+   "word": "दूसरा"
+  },
+  "nonumber": {
+   "t": 30.98,
+   "frame": 929,
+   "matched": true,
+   "word": "नंबर"
+  },
+  "random": {
+   "t": 32.79,
+   "frame": 984,
+   "matched": true,
+   "word": "random",
+   "manual": true
+  },
+  "key": {
+   "t": 35.16,
+   "frame": 1055,
+   "matched": true,
+   "word": "चाबी"
+  },
+  "code": {
+   "t": 36.35,
+   "frame": 1090,
+   "matched": true,
+   "word": "code",
+   "manual": true
+  },
+  "new": {
+   "t": 38.1,
+   "frame": 1143,
+   "matched": true,
+   "word": "नया."
+  },
+  "term2": {
+   "t": 39.53,
+   "frame": 1186,
+   "matched": true,
+   "word": "cryptogram.",
+   "manual": true
+  },
+  "copy": {
+   "t": 40.16,
+   "frame": 1205,
+   "matched": true,
+   "word": "कॉपी"
+  },
+  "declined": {
+   "t": 42.48,
+   "frame": 1274,
+   "matched": true,
+   "word": "मना"
+  },
+  "lock3": {
+   "t": 43.96,
+   "frame": 1319,
+   "matched": true,
+   "word": "तीसरा"
+  },
+  "wallet": {
+   "t": 46.1,
+   "frame": 1383,
+   "matched": true,
+   "word": "वॉलेट"
+  },
+  "bothwake": {
+   "t": 48.38,
+   "frame": 1451,
+   "matched": true,
+   "word": "दोनों"
+  },
+  "oneCard": {
+   "t": 51.22,
+   "frame": 1537,
+   "matched": true,
+   "word": "एक"
+  },
+  "collision": {
+   "t": 52.93,
+   "frame": 1588,
+   "matched": true,
+   "word": "card",
+   "manual": true
+  },
+  "lock4": {
+   "t": 54.41,
+   "frame": 1632,
+   "matched": true,
+   "word": "चौथा",
+   "manual": true
+  },
+  "kyc": {
+   "t": 56.64,
+   "frame": 1699,
+   "matched": true,
+   "word": "KYC"
+  },
+  "named": {
+   "t": 59.68,
+   "frame": 1790,
+   "matched": true,
+   "word": "नाम"
+  },
+  "rbi": {
+   "t": 61.51,
+   "frame": 1845,
+   "matched": true,
+   "word": "R",
+   "manual": true
+  },
+  "cap": {
+   "t": 62.33,
+   "frame": 1870,
+   "matched": true,
+   "word": "पाँच",
+   "manual": true
+  },
+  "allLocks": {
+   "t": 62.96,
+   "frame": 1889,
+   "matched": true,
+   "word": "चार"
+  },
+  "prize": {
+   "t": 65.96,
+   "frame": 1979,
+   "matched": true,
+   "word": "पाँच",
+   "manual": true
+  },
+  "notpocket": {
+   "t": 68.08,
+   "frame": 2042,
+   "matched": true,
+   "word": "जेब"
+  },
+  "otp": {
+   "t": 69.49,
+   "frame": 2085,
+   "matched": true,
+   "word": "O",
+   "manual": true
+  }
+ },
+ "beats": {
+  "b1": {
+   "t": 0.0,
+   "frame": 0,
+   "matched": true,
+   "word": "ये"
+  },
+  "b2": {
+   "t": 11.22,
+   "frame": 337,
+   "matched": true,
+   "word": "पहला"
+  },
+  "b3": {
+   "t": 28.54,
+   "frame": 856,
+   "matched": true,
+   "word": "दूसरा"
+  },
+  "b4": {
+   "t": 43.96,
+   "frame": 1319,
+   "matched": true,
+   "word": "तीसरा"
+  },
+  "b5": {
+   "t": 54.41,
+   "frame": 1632,
+   "matched": true,
+   "word": "चौथा",
+   "manual": true
+  },
+  "b6": {
+   "t": 62.96,
+   "frame": 1889,
+   "matched": true,
+   "word": "चार"
+  }
+ }
+}

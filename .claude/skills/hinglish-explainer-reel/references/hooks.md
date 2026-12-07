@@ -25,6 +25,20 @@ The **first sentence is the hook**. Rules:
 | Direct challenge | "<Thing viewer uses daily> — tumhe lagta hai tum jaante ho kaise kaam karta hai?" | "ChatGPT se kal ka sales data poocho — dekho kya hota hai." |
 | Number tease | "<Number> <unit> mein <surprising outcome>." | "0.3 second mein tumhara paisa 4 banks se guzarta hai." |
 
+### Skincare / everyday science hooks
+
+For skincare, health, nutrition and body topics the hook is about **the viewer's own body or
+habit**, not the science. Start from something they've felt, seen in the mirror, or believed.
+
+| Pattern | Pattern shape | Example |
+|---|---|---|
+| Myth-buster | "<Viral skincare/health belief>? <Short doubt>." | "Vitamin C aur Niacinamide saath lagane se skin burn hoti hai? Bilkul nahi." |
+| Hidden damage you can't see | "<Everyday habit> — andar <invisible damage> ho raha hai." | "Cloudy din pe sunscreen skip kiya? UV tab bhi skin ke andar ghus raha hai." |
+| Everyday-habit mechanism | "<Daily habit/sensation> ke baad <familiar effect> kyun hota hai?" | "Subah coffee peene ke 2 ghante baad crash kyun aata hai?" |
+
+Keep the science out of line 1 (no "salicylic acid ek BHA hai"), and never make a medical claim
+the reel can't back up — the hook's promise must be paid off by the mechanism.
+
 Avoid: questions with an obvious answer ("Kya AI important hai?"), vague hype ("Ye video
 tumhara dimaag hila dega"), clickbait the video doesn't pay off, fake numbers. **Every
 claim in the hook must be true and paid off later in the script.**
@@ -52,7 +66,9 @@ Keep them ≤ 8 words; vary them — never the same re-hook twice in one script.
 - **Close the opening loop explicitly** in the last 15 s (callback to the hook's specific:
   the fish tank, the 10GB, the PS5).
 - End on a **punchline** that reframes the idea in ≤ 10 words — a line people repeat or
-  comment on. Optional soft prompt (one short line max): "Comment karo agar…" only if natural.
+  comment on. **Never end on a recap/summary line** — viewers swipe the moment it feels over.
+- The ending shape comes from the chosen style in `script-styles.md`. **No spoken CTA** — the
+  closing question/loop line *is* the engagement hook; the explicit ask goes in the caption.
 - Loop-friendly ending: if the last line flows back into the first, viewers rewatch.
 
 ## 5. Visual hook (applies to the composition)

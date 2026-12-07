@@ -41,7 +41,9 @@
     "model": "node .claude/skills/hinglish-3d-reel/scripts/model.cjs",
     "frame-check": "node .claude/skills/hinglish-3d-reel/scripts/frame-check.mjs",
     "publish-kit": "node scripts/publish-kit.cjs",
-    "sfx": "node scripts/sfx.cjs"
+    "sfx": "node scripts/sfx.cjs",
+    "sim-audio": "node scripts/sim-audio.cjs",
+    "sim-publish": "node scripts/sim-publish.cjs"
   },
   "allowScripts": {
     "esbuild": false

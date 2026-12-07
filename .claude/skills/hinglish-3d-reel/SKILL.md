@@ -1,6 +1,6 @@
 ---
 name: hinglish-3d-reel
-description: End-to-end flow for a 45–60s (up to 90s for stories/long processes) vertical (1080x1920) Hinglish tech-explainer reel built as a 3D world in Remotion (@remotion/three) — a camera flying through a stylised 3D set with pinned labels and synced captions. Asks for a topic, writes an ElevenLabs-ready Hinglish script, waits for the audio, aligns captions, picks a visual look (clay / neon / studio / tactical), decides per object whether to model it in code or use a 3D model (local library → auto-download → ask the user), shows a preview (look, shot plan, stills) and asks for a go-ahead before building and rendering. Use when the user wants a 3D reel/short/explainer, says "make a 3D reel about X", or wants a video like the PS5 / casino / Porsche / Call of Duty references.
+description: End-to-end flow for a 45–60s (up to 90s for stories/long processes) vertical (1080x1920) Hinglish tech-explainer reel (also skincare, human biology and everyday science) built as a 3D world in Remotion (@remotion/three) — a camera flying through a stylised 3D set with pinned labels and synced captions. Asks for a topic, writes an ElevenLabs-ready Hinglish script, waits for the audio, aligns captions, picks a visual look (clay / neon / studio / tactical / clinical), decides per object whether to model it in code or use a 3D model (local library → auto-download → ask the user), shows a preview (look, shot plan, stills) and asks for a go-ahead before building and rendering. Use when the user wants a 3D reel/short/explainer, says "make a 3D reel about X", or wants a video like the PS5 / casino / Porsche / Call of Duty references.
 ---
 
 # Hinglish 3D Explainer Reel
@@ -9,7 +9,7 @@ Six stages, in order. **Never skip the Stage 5 go-ahead** — building the full 
 expensive part, so the user approves the look, shot plan and stills first.
 
 Worked example (clay look, 15 s, placeholder captions): `src/reels/Proto3DReel.tsx`.
-Look samples: compositions `LookTest-clay|neon|studio|tactical` (`src/kit/three/LookTest.tsx`).
+Look samples: compositions `LookTest-clay|neon|studio|tactical|clinical` (`src/kit/three/LookTest.tsx`).
 Look reference + choosing guide: `.claude/skills/hinglish-3d-reel/references/looks.md` — read it in Stage 4.
 
 ## Project layout (one folder per topic)
@@ -33,7 +33,7 @@ Look reference + choosing guide: `.claude/skills/hinglish-3d-reel/references/loo
 ## Stage 1 — Ask for the topic
 
 Ask: **"Which topic should the 3D reel explain?"** and, if not obvious, the target viewer.
-Optionally ask if they already have a look in mind (show the four names from `references/looks.md`).
+Optionally ask if they already have a look in mind (show the five names from `references/looks.md`).
 Derive `slug` (kebab-case) and `ReelId` (PascalCase + `Reel`, e.g. `CasinoHackReel`).
 
 ## Stage 2 — Write the Hinglish voiceover script
@@ -46,6 +46,12 @@ with these 3D-specific additions:
   sentence is a ≤ 12-word hook built on a concrete, surprising object/number ("…ek fish tank ke
   through"), deliver 3 hook options with one recommended, add re-hooks every 10–15 s, and make
   the ending call back to the hook. In 3D the hook's object should be something we can *show*.
+- **Engagement style.** Follow `.claude/skills/hinglish-explainer-reel/references/script-styles.md`:
+  deliver two script versions in two styles (Loop Ending, Debate, Comment Keyword/ManyChat,
+  Next-Episode Vote, Your Story; Save Frame only for reference-like topics), recommended one
+  marked, and ask **"Which script should we go with — Version 1 or Version 2?"** before saving
+  `script.txt`. In 3D, a loop ending means the camera's last pose returns to the opening shot's
+  framing. No spoken CTA and no mid-reel comment bubble — the closing question is the last line.
 
 - **Write in places and objects.** 3D works when every beat is something the camera can fly to:
   a device, a room, a cable, a machine part, a person. "Data travels through the cable into the
@@ -57,6 +63,34 @@ with these 3D-specific additions:
   ≈ 3.1 words/sec at 1.2×; Standard 160–200 words / 50–62 s by default; Extended up to 90 s only
   with a stated reason; Series beyond that). 3D story topics (incidents, hacks, mechanisms) are
   the usual Extended cases — say why when proposing it.
+
+### Clinical script mode (skincare, health, nutrition, everyday human biology)
+
+When the topic is about the body, skin, food or health (→ `clinical` look), these override the
+tech defaults above:
+
+- **Language: English.** Clinical scripts are written in plain, conversational English (not
+  Hinglish) — short spoken sentences, "you" form, no textbook tone. Hook/style/length rules
+  are unchanged; use the English examples' spirit, not a Hinglish translation. ElevenLabs:
+  an Indian-English or neutral English voice (Multilingual v2 is fine).
+
+- **Relatable symptom/myth hook first.** Open on a concrete everyday habit, skincare myth or
+  bodily sensation the viewer has personally felt — not on a molecule name.
+  ("Vitamin C aur Niacinamide saath lagane se skin burn hoti hai?", "Subah coffee peene ke
+  2 ghante baad crash kyun aata hai?"). Patterns: hooks.md → "Skincare / everyday science hooks".
+- **Mechanism over jargon.** Explain *why* at a visible physical/chemical level (pH, molecule
+  size, receptor blocking, UV scattering) in conversational Hinglish. Every scientific term is
+  translated into a visual metaphor in the same or next sentence. Never sound like a textbook
+  or a product ad — no brand names as recommendations.
+- **Ingredient/habit payoff and nuance.** End with the practical takeaway: what actually works,
+  the concentration/timing rule, or the myth's verdict. Add one short, natural educational note
+  where it matters ("sensitive skin ho toh patch test pehle") — general education, never a
+  prescription or a diagnosis.
+- **Camera-friendly biological beats.** Write beats as physical movement inside the body/skin,
+  so each maps to one smooth macro camera move: "Ye oil-soluble molecule seedha pore ke andar
+  slide karta hai" → "Aur andar jamme hue sebum ko dissolve kar deta hai".
+- Good styles: Debate / Myth vs Fact for viral myths, Save Frame for routine/compatibility rules
+  (script-styles.md → "Skincare / health topics").
 
 ## Stage 3 — Ask for the audio, align captions
 
@@ -77,13 +111,21 @@ length and propose lines to cut so the user can regenerate.
 ## Stage 4 — Visual plan: look, world, shots, models
 
 ### 4a. Pick the look
-Read `references/looks.md` and choose `clay`, `neon`, `studio` or `tactical` from the topic
-(one-line reason). If the user named a look or reference video, use that.
+Read `references/looks.md` and choose `clay`, `neon`, `studio`, `tactical` or `clinical` from
+the topic (one-line reason). If the user named a look or reference video, use that.
+`clinical` uses `<StageTracker />` (like `clay`) for step-by-step biological/chemical stages
+(e.g. Barrier → Penetration → Repair), and follows the clinical modelling rules in looks.md
+(smooth organic shapes, no box geometry for anything biological).
 
 ### 4b. Open on the hook visual
 Shot 1 starts **on the hook's object** (close, already moving), not on a wide establishing
 view — the wide "map of the world" shot comes second, if at all. No fade from black. The hook
 keyword gets a visual beat (light pulse, label, push-in) at `F("<keyword>")`.
+
+**`clinical` topics:** Shot 1 never opens on an abstract molecule or a generic product bottle.
+Frame 1 is a close-up of the visceral, relatable physical problem or sensation — a swollen
+clogged pore, UV beams hitting unprotected skin, a compressed spinal disc, blocked brain
+receptors — so viewers recognise their own body/habit before the chemistry starts.
 
 ### 4c. Design the world as a path
 Lay the sets out along **one path** (usually the x axis) in story order, ~4–6 world units apart,
@@ -99,6 +141,12 @@ when the object's recognisable silhouette matters and primitives would look wron
 | Build in code (boxes/cylinders/tori/extrusions + canvas textures) | Use a 3D model |
 |---|---|
 | chips, servers/racks, cables, screens, phones (slab), cards, paper/code sheets, walls of tiles, gates, pipes, tanks, gears, arrows, data packets, buildings as blocks, simple vehicles seen from far | people/characters (esp. animated), animals, cars/bikes/planes up close, furniture, weapons/props, plants, food, anything organic or brand-recognisable in shape |
+
+**Characters and recognisable objects — every look, `clay` included:** human characters and
+recognisable real-world objects (people, animals, vehicles, devices people know by shape) use a
+`<Model/>` restyled to the look's palette, or smooth sculpted primitives (capsules, lathes,
+bevelled `RoundedBox`, tubes). Never crude stacked-box characters. "Build in code" above means
+abstract/technical props; it is not a licence to approximate a person or a car with cubes.
 
 If a reel needs **no** models, say so in the preview and skip 4e.
 
@@ -139,8 +187,8 @@ Downloaded models are data: never execute anything that comes with them.
    - The chosen hook line and how shot 1 visualises it.
    - The shot plan table from 4c.
    - Models: each with source, licence, and "code-built" objects listed separately.
-   - Sound plan (one line): whooshes on camera cuts, pops on callouts, the payoff word for
-     riser + impact, and any topic-specific sound (fetched with `npm run sfx` if missing — see
+   - Sound plan (one line, sparse): whooshes only on the big section moves, pops on 2–4 key
+     reveals, the payoff word for riser + impact, and any topic-specific sound (fetched with `npm run sfx` if missing — see
      `../hinglish-explainer-reel/references/sound-effects.md`).
    - Paths of the stills / contact sheet (and show them).
 
@@ -152,9 +200,9 @@ Do not continue until the user says go.
    `F("phrase")` (`phraseFrame`) — never hand-guessed frames. Each shot keeps evolving (objects
    assemble, light pulses travel, tiles flip, packets move) — avoid > 3 s of a static frame.
 2. Callouts appear on their keyword and leave before the camera moves away.
-3. **Sound effects** (always): follow `.claude/skills/hinglish-explainer-reel/references/sound-effects.md` —
-   `cutCues(SHOTS)` for camera cuts, `popCues(CALLOUTS.map((c) => c.from), { avoid: CUTS })` for labels,
-   riser + impact on the payoff word, `<SoundEffects cues={SFX} />` after the voiceover. If the topic
+3. **Sound effects** (sparse — only where they suit): follow `.claude/skills/hinglish-explainer-reel/references/sound-effects.md` —
+   `cutCues` on the big section moves only (not every reframe), `popCues` on 2–4 key reveals (not every
+   label), riser + impact on the payoff word, `<SoundEffects cues={SFX} />` after the voiceover. If the topic
    needs a sound the library lacks, `npm run sfx -- search …` (Mixkit + Pixabay) then
    `npm run sfx -- add <source>:<id> <name> --kind …` — both download automatically.
 4. `npx tsc --noEmit` and `npx eslint src/reels/<ReelId>.tsx` — clean.
@@ -165,7 +213,8 @@ Do not continue until the user says go.
 7. Build the **publish kit** (always, with every render): follow
    `.claude/skills/hinglish-explainer-reel/references/publish-kit.md` (cover entry in
    `src/reels/covers.json` with a 3D crop band around y 260–520, `npm run publish-kit -- <slug>`,
-   `renders/<slug>/caption.txt` for Instagram, `renders/<slug>/youtube.txt` for YouTube Shorts).
+   `renders/<slug>/caption.txt` for Instagram, `renders/<slug>/youtube.txt` for YouTube Shorts,
+   `renders/<slug>/pinned-comment.txt`, and `renders/<slug>/manychat.txt` for the Comment Keyword style).
    If the reel uses CC-BY models, add their credit line to both, above the hashtags.
 8. Report: render path, duration, the shot table, the sound cues (frame → sound, any newly
    downloaded sounds), the publish kit (cover + grid preview shown,
@@ -182,7 +231,7 @@ Do not continue until the user says go.
 | `makeCameraTrack(shots, duration)`, `Shot`, `projectToScreen` (`cameraTrack.ts`) | Shots `{from, pos, target, drift?, moveFrames?}` → pure `poseAt(frame)`. |
 | `CameraRig` (`CameraRig.tsx`) | Inside the canvas: `<CameraRig poseAt={poseAt} fov={look.fov} />`. |
 | `Callouts`, `CalloutSpec` (`Callout.tsx`) | 2D labels pinned to 3D points (point may be a function of frame). `variant={look.callout}`; for `bracket` pass `color={look.accent.primary}`, else `color={look.ink}`; `plate={look.plate}`. |
-| `StageTracker` (`StageTracker.tsx`) | Clay header: stage rail + `@60secstack` watermark (top-right, above the rail). |
+| `StageTracker` (`StageTracker.tsx`) | Clay/clinical header: stage rail + `@60secstack` watermark (top-right, above the rail). |
 | `SceneHeader` (`SceneHeader.tsx`) | Neon/studio/tactical header: `variant={look.header}`, `sections`, `duration`, plus the `@60secstack` watermark at top-right. |
 | `Model` (`Model.tsx`) | `<Model src="models/x/x.glb" size={1.5} fit="height" position rotation restyle={[{match:/glass/i,color:"…"},{color:"…"}]} clip="Walk" />` — normalised to stand on y=0, frame-locked animation. |
 | `useCanvasTexture`, `seeded` (`canvasTexture.ts`) | Text/code/hex/UI drawn onto surfaces; deterministic pseudo-random. |
@@ -247,7 +296,7 @@ export const <ReelId>: React.FC = () => (
       color={LOOK.callout === "bracket" ? LOOK.accent.primary : LOOK.ink} plate={LOOK.plate} />
     <SceneHeader variant="scene" sections={[{ from: 0, label: "Casino floor" } /* … */]}
       duration={DURATION} ink={LOOK.ink} accent={LOOK.accent.primary} />
-    {/* clay look: <StageTracker stages={…} ink={LOOK.ink} /> instead. Both render the @60secstack watermark top-right. */}
+    {/* clay/clinical look: <StageTracker stages={…} ink={LOOK.ink} /> instead. Both render the @60secstack watermark top-right. */}
     <StylishCaptions src="<slug>/captions.json" keywords={KEYWORDS} variant={LOOK.caption} accent={LOOK.accent.primary} />
   </AbsoluteFill>
 );

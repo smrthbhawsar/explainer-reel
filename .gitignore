@@ -8,3 +8,9 @@ out
 
 # Final rendered reels (large binaries)
 renders
+
+# Sim reel intermediate audio (regenerate with npm run sim-audio -- <slug>)
+public/*/soundtrack.raw.wav
+
+# Local speech-to-text env for cue alignment (recreate: see .claude/skills/cinematic-explainer-reel/SKILL.md)
+tools/whisper/.venv

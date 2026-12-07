@@ -1,0 +1,19 @@
+# delhi-fog-landing · HOW IT WORKS · LOCKED 2026-11-28 (Version A, 60s cut)
+# {b:id} = beat start, {c:id} = on-screen cue fires on the next spoken word.
+# Acronyms spelled the way they should be spoken (ILS, CAT IIIB, DGCA); screen labels use the real forms.
+
+{b:b1}{c:time}दिसंबर की सुबह, दिल्ली. विज़िबिलिटी {c:vis50}पचास मीटर. तुम्हारी फ़्लाइट {c:landed}उतर गई, पीछे वाली {c:diverted}जयपुर भेज दी गई. {c:same}Same fog, same runway. क्यों?
+
+{b:b2}क्योंकि पचास मीटर पे पायलट को रनवे {c:hidden}दिखता ही नहीं. रनवे {c:runway}ख़ुद रास्ता बताता है.
+
+{b:b3}उसके एंड से दो इनविज़िबल {c:beams}रेडियो बीम निकलते हैं. एक बताता है {c:lr}लेफ़्ट या राइट, दूसरा {c:slope}तीन डिग्री की ढलान. दोनों सिग्नल {c:centre}बराबर, मतलब तुम सीधे रास्ते पे हो. इसे कहते हैं {c:ils}आई एल एस.
+
+{b:b4}दिल्ली के {c:cat3b}कैट थ्री बी रनवे पे प्लेन {c:autoland}ख़ुद उतरता है. {c:flare}नाक उठाता है, और {c:rollout}सेंटर लाइन पे ख़ुद रुकता है. {c:three}दो-तीन अलग ऑटोपायलट साथ चलते हैं, {c:onefail}एक फ़ेल हो, तो बाक़ी लैंडिंग पूरी करते हैं. इसे कहते हैं {c:failop}fail-operational.
+
+{b:b5}अब असली ट्विस्ट. फ़ॉग में उतरने के लिए {c:keys}तीन चाबी चाहिए: {c:krunway}कैट थ्री रनवे, {c:kplane}कैट थ्री प्लेन, और {c:kpilot}कैट थ्री ट्रेंड पायलट. एक भी कम, तो {c:divert}डाइवर्ट. दो हज़ार तेईस में {c:dgca}डीजीसीए ने Air India और SpiceJet पे {c:fine}तीस-तीस लाख का जुर्माना लगाया, बिना ट्रेनिंग वाले पायलट भेजने के लिए.
+
+{b:b6}अगली बार फ़्लाइट डाइवर्ट हो, तो {c:callback}पायलट को मत कोसना. {c:missing}तीन में से एक चाबी ग़ायब थी.
+
+{b:b7}अब {c:yours}एयरपोर्ट तुम्हारा है. {c:twenty}बीस फ़्लाइट्स हवा में, {c:fuel}फ़्यूल कम. {c:queue}लाइन में रखोगे, या {c:jaipur}जयपुर भेजोगे? {c:comment}कमेंट में बताओ.
+
+{b:sign}{c:brand}This is Sixty Sec Stack. The tech behind everyday things.

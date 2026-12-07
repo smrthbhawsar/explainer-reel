@@ -124,24 +124,24 @@ export const Ground: React.FC = () => (
       <planeGeometry args={[300, 300]} />
       <meshStandardMaterial color={C.outer} roughness={1} />
     </mesh>
-    {/* oval outfield */}
-    <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.004, 0]} scale={[21, 11, 1]} receiveShadow>
+    {/* oval outfield (raised 3 cm: at 4 mm it z-fought with the ground from high crane shots → radial wedges) */}
+    <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.03, 0]} scale={[21, 11, 1]} receiveShadow>
       <circleGeometry args={[1, 96]} />
       <meshStandardMaterial color={C.outfield} roughness={1} />
     </mesh>
     {/* boundary rope */}
-    <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.05, 0]} scale={[20, 10, 1]}>
+    <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.07, 0]} scale={[20, 10, 1]}>
       <torusGeometry args={[1, 0.004, 6, 128]} />
       <meshStandardMaterial color="#D9D6CC" />
     </mesh>
     {/* pitch strip */}
-    <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.008, 0]} receiveShadow>
+    <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.045, 0]} receiveShadow>
       <planeGeometry args={[24, 3.05]} />
       <meshStandardMaterial color={C.pitch} roughness={1} />
     </mesh>
     {/* creases: popping (±8.84) and bowling (±10.06) */}
     {[-10.06, -8.84, 8.84, 10.06].map((x) => (
-      <mesh key={x} rotation={[-Math.PI / 2, 0, 0]} position={[x, 0.012, 0]}>
+      <mesh key={x} rotation={[-Math.PI / 2, 0, 0]} position={[x, 0.055, 0]}>
         <planeGeometry args={[0.05, 3.05]} />
         <meshStandardMaterial color={C.crease} />
       </mesh>

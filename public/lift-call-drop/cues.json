@@ -1,0 +1,189 @@
+{
+ "fps": 30,
+ "duration": 80.05,
+ "frames": 2402,
+ "cues": {
+  "door": {
+   "t": 4.86,
+   "frame": 146,
+   "matched": "shifted"
+  },
+  "hello": {
+   "t": 8.44,
+   "frame": 253,
+   "matched": "shifted"
+  },
+  "floor3": {
+   "t": 10.94,
+   "frame": 328,
+   "matched": "shifted"
+  },
+  "cut": {
+   "t": 11.4,
+   "frame": 342,
+   "matched": "shifted"
+  },
+  "twosec": {
+   "t": 14.52,
+   "frame": 436,
+   "matched": "shifted"
+  },
+  "tower": {
+   "t": 20.96,
+   "frame": 629,
+   "matched": "shifted"
+  },
+  "question": {
+   "t": 23.72,
+   "frame": 712,
+   "matched": "shifted"
+  },
+  "steel": {
+   "t": 28.84,
+   "frame": 865,
+   "matched": "shifted"
+  },
+  "bounce": {
+   "t": 31.98,
+   "frame": 959,
+   "matched": "shifted"
+  },
+  "faraday": {
+   "t": 33.8,
+   "frame": 1014,
+   "matched": "shifted"
+  },
+  "towerloud": {
+   "t": 37.04,
+   "frame": 1111,
+   "matched": "shifted"
+  },
+  "watt": {
+   "t": 40.44,
+   "frame": 1213,
+   "matched": "shifted"
+  },
+  "down": {
+   "t": 41.82,
+   "frame": 1255,
+   "matched": "shifted"
+  },
+  "uplink": {
+   "t": 44.18,
+   "frame": 1325,
+   "matched": "shifted"
+  },
+  "design": {
+   "t": 46.72,
+   "frame": 1402,
+   "matched": "shifted"
+  },
+  "opt1": {
+   "t": 49.66,
+   "frame": 1490,
+   "matched": "shifted"
+  },
+  "opt2": {
+   "t": 54.02,
+   "frame": 1621,
+   "matched": "shifted"
+  },
+  "hello2": {
+   "t": 58.38,
+   "frame": 1751,
+   "matched": "shifted"
+  },
+  "count": {
+   "t": 62.6,
+   "frame": 1878,
+   "matched": "shifted"
+  },
+  "timer": {
+   "t": 64.86,
+   "frame": 1946,
+   "matched": "shifted"
+  },
+  "recover": {
+   "t": 66.32,
+   "frame": 1990,
+   "matched": "shifted"
+  },
+  "fail": {
+   "t": 69.56,
+   "frame": 2087,
+   "matched": "shifted"
+  },
+  "rlf": {
+   "t": 71.58,
+   "frame": 2147,
+   "matched": "shifted"
+  },
+  "reconnect": {
+   "t": 75.14,
+   "frame": 2254,
+   "matched": "shifted"
+  },
+  "doorsopen": {
+   "t": 77.96,
+   "frame": 2339,
+   "matched": "shifted"
+  },
+  "saved": {
+   "t": 78.92,
+   "frame": 2368,
+   "matched": "shifted"
+  },
+  "claim": {
+   "t": 0.0,
+   "frame": 0,
+   "matched": "hook-v2"
+  },
+  "kaata": {
+   "t": 2.41,
+   "frame": 72,
+   "matched": "hook-v2"
+  }
+ },
+ "beats": {
+  "b1": {
+   "t": 4.86,
+   "frame": 146,
+   "matched": "shifted"
+  },
+  "b2": {
+   "t": 18.18,
+   "frame": 545,
+   "matched": "shifted"
+  },
+  "b3": {
+   "t": 25.64,
+   "frame": 769,
+   "matched": "shifted"
+  },
+  "b5": {
+   "t": 34.52,
+   "frame": 1036,
+   "matched": "shifted"
+  },
+  "b6": {
+   "t": 45.78,
+   "frame": 1373,
+   "matched": "shifted"
+  },
+  "b7": {
+   "t": 55.48,
+   "frame": 1664,
+   "matched": "shifted"
+  },
+  "b8": {
+   "t": 72.8,
+   "frame": 2184,
+   "matched": "shifted"
+  },
+  "b0": {
+   "t": 0.0,
+   "frame": 0,
+   "matched": "hook-v2"
+  }
+ }
+}

@@ -1,0 +1,23 @@
+{
+  "otp-crack": {
+    "reelId": "OtpCrackReel",
+    "frame": 534,
+    "title": ["OTP {CRACK}", "HO SAKTA HAI?"],
+    "sub": "10,00,000 CODES VS 3 TRY",
+    "accent": "#EF4444"
+  },
+  "blurry-reel": {
+    "reelId": "BlurryReel",
+    "frame": 741,
+    "title": ["REEL PEHLE", "{DHUNDHLI} KYUN?"],
+    "sub": "240P SE 1080P TAK",
+    "accent": "#38BDF8"
+  },
+  "phone-spring": {
+    "reelId": "PhoneSpringReel",
+    "frame": 135,
+    "title": ["PHONE MEIN", "{SPRING} HAI?"],
+    "sub": "AUTO MEIN BHI STEPS!",
+    "accent": "#FACC15"
+  }
+}

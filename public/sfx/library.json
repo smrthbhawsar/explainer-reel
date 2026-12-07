@@ -206,5 +206,17 @@
     "source": "mixkit",
     "id": "790",
     "title": "Cinematic trailer riser"
+  },
+  "click-latch": {
+    "kind": "pop",
+    "peak": 0.35,
+    "norm": 2.24,
+    "length": 0.6,
+    "use": "Mechanical latch snap (nozzle auto shut-off click)",
+    "source": "pixabay",
+    "id": "359987",
+    "title": "Cassette Recorder Stop Button – Mechanical Click Sound",
+    "creator": "arunangshubanerjee",
+    "added": "2026-12-07"
   }
 }

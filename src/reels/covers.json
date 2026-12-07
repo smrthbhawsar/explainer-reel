@@ -7,7 +7,12 @@
     "mcp",
     "scam-detection",
     "drs-hawkeye",
-    "ultraedge"
+    "ultraedge",
+    "tatkal",
+    "sunscreen-uv",
+    "umpires-call",
+    "laptop-xray",
+    "petrol-nozzle-click"
   ],
   "covers": {
     "upi": {
@@ -118,6 +123,86 @@
       "accent": "#EF4444",
       "crop": {
         "y": 280,
+        "h": 760,
+        "scale": 1
+      }
+    },
+    "tatkal": {
+      "reelId": "TatkalReel",
+      "frame": 70,
+      "series": "HOW IT WORKS",
+      "title": [
+        "10 baje click,",
+        "phir bhi {WAITING}?"
+      ],
+      "sub": "Tatkal · IRCTC · Bots",
+      "accent": "#F59E0B",
+      "crop": {
+        "y": 440,
+        "h": 760,
+        "scale": 1
+      }
+    },
+    "sunscreen-uv": {
+      "reelId": "SunscreenReel",
+      "frame": 120,
+      "series": "SKIN SCIENCE",
+      "title": [
+        "Sunscreen bounces",
+        "UV like a {mirror}?"
+      ],
+      "sub": "UV · Zinc oxide · Avobenzone",
+      "accent": "#EF4444",
+      "crop": {
+        "y": 380,
+        "h": 760,
+        "scale": 1
+      }
+    },
+    "umpires-call": {
+      "reelId": "UmpiresCallReel",
+      "frame": 112,
+      "series": "CRICKET TECH · EP 3",
+      "title": [
+        "Stumps pe lagi,",
+        "phir bhi {NOT OUT}?"
+      ],
+      "sub": "Umpire's Call · Hawk-Eye · DRS",
+      "accent": "#38BDF8",
+      "crop": {
+        "y": 280,
+        "h": 760,
+        "scale": 1
+      }
+    },
+    "laptop-xray": {
+      "reelId": "LaptopXrayReel",
+      "frame": 240,
+      "series": "HOW IT WORKS",
+      "title": [
+        "Laptop bahar",
+        "kyun {nikalwate}?"
+      ],
+      "sub": "Dual-Energy X-ray · CT Scanner",
+      "accent": "#F59E0B",
+      "crop": {
+        "y": 420,
+        "h": 760,
+        "scale": 1
+      }
+    },
+    "petrol-nozzle-click": {
+      "reelId": "NozzleClickReel",
+      "frame": 1690,
+      "series": "HOW IT WORKS",
+      "title": [
+        "Koi {sensor} nahi,",
+        "phir bhi click?"
+      ],
+      "sub": "Venturi · Vacuum · Diaphragm",
+      "accent": "#EF4444",
+      "crop": {
+        "y": 440,
         "h": 760,
         "scale": 1
       }

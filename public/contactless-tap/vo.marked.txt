@@ -1,0 +1,15 @@
+# contactless-tap · HOW IT WORKS EP 6 · Version B (promise + four locks) · 2026-12-07
+# {b:id} = beat start, {c:id} = on-screen cue fires on the next spoken word.
+# Everyday loanwords in Devanagari (Indian pronunciation); tech terms in Latin (spoken as English).
+
+{b:b1}{c:tap}ये कार्ड बिना {c:nopin}PIN के {c:fivek}पाँच हज़ार रुपये काट लेता है. तो भीड़ वाली {c:metro}मेट्रो में, चोर तुम्हारी {c:pocket}जेब पे मशीन क्यों नहीं लगा देता? {c:wait}पर रुको. चोर और तुम्हारे पैसों के बीच {c:locks}चार ताले हैं.
+
+{b:b2}{c:lock1}पहला ताला. कार्ड में {c:nobattery}ना बैटरी है, ना स्विच. किनारे-किनारे {c:coil}ताँबे की एक coil है. मशीन की {c:field}magnetic field उसमें करंट जगाती है, और {c:chipon}चिप ज़िंदा होती है. इसे कहते हैं {c:term1}inductive coupling. ये field सिर्फ़ {c:fourcm}चार centimeter तक चलती है. चोर को मशीन {c:stick}जेब से चिपकानी पड़ेगी.
+
+{b:b3}{c:lock2}दूसरा ताला. कार्ड अपना {c:nonumber}नंबर नहीं देता. मशीन एक {c:random}random number भेजती है, चिप अंदर छुपी {c:key}चाबी से sign करके {c:code}code देती है. हर tap पे {c:new}नया. इसे कहते हैं {c:term2}cryptogram. {c:copy}कॉपी करके दोबारा चलाओ, तो बैंक {c:declined}मना कर देता है.
+
+{b:b4}{c:lock3}तीसरा ताला, सबसे मज़ेदार. {c:wallet}वॉलेट में दो tap वाले कार्ड साथ हैं? {c:bothwake}दोनों एक साथ जागते हैं, और मशीन कहती है: {c:oneCard}एक ही कार्ड दिखाओ. इसे {c:collision}card collision कहते हैं.
+
+{b:b5}{c:lock4}चौथा ताला. ये मशीन {c:kyc}KYC के बिना नहीं मिलती. हर रुपया एक {c:named}नाम वाले अकाउंट में जाता है. और {c:rbi}R B I की limit, {c:cap}पाँच हज़ार.
+
+{b:b6}{c:allLocks}चार ताले, और इनाम सिर्फ़ {c:prize}पाँच हज़ार. इसलिए चोर तुम्हारी {c:notpocket}जेब नहीं, तुम्हारा {c:otp}O T P माँगता है.
