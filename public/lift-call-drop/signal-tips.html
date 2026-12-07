@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<title>SIGNAL · 5 tips · 60SecStack</title>
+<style>
+  @font-face { font-family: "Inter"; src: url("../fonts/Inter-Variable.ttf"); font-weight: 100 900; }
+  @font-face { font-family: "JetBrains Mono"; src: url("../fonts/JetBrainsMono-Variable.ttf"); font-weight: 100 800; }
+  @font-face { font-family: "Barlow Condensed"; src: url("../fonts/BarlowCondensed-Bold.ttf"); font-weight: 700; }
+  @page { size: 1080px 1920px; margin: 0; }
+  :root { --base:#0E1A2E; --deep:#08111F; --text:#F2F5FA; --dim:#8FA3BF; --amber:#F5C542; --green:#3DDC97; --red:#F0506E; --cyan:#4FE3F0; --stroke:rgba(150,190,255,0.28); }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1920px; }
+  body {
+    background: var(--base);
+    background-image:
+      radial-gradient(ellipse at 50% 0%, rgba(79,227,240,0.10) 0%, rgba(14,26,46,0) 55%),
+      linear-gradient(rgba(120,160,220,0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(120,160,220,0.06) 1px, transparent 1px);
+    background-size: auto, 60px 60px, 60px 60px;
+    color: var(--text);
+    font-family: "Inter", sans-serif;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+    padding: 72px 72px 0;
+    position: relative;
+    overflow: hidden;
+  }
+  .top { display: flex; justify-content: space-between; align-items: center; }
+  .series { font-family: "JetBrains Mono"; font-weight: 600; font-size: 24px; letter-spacing: .18em; color: var(--dim); border: 1px solid var(--stroke); border-radius: 10px; padding: 10px 16px; background: rgba(8,17,31,.55); }
+  .brand { display: flex; align-items: center; gap: 12px; font-weight: 800; font-size: 30px; background: rgba(11,15,25,.66); border: 1px solid rgba(56,189,248,.32); border-radius: 30px; padding: 8px 20px; }
+  .kicker { margin-top: 52px; font-family: "JetBrains Mono"; font-weight: 600; font-size: 24px; letter-spacing: .22em; color: var(--amber); display: flex; align-items: center; gap: 16px; }
+  .kicker::before { content: ""; width: 44px; height: 2px; background: var(--amber); }
+  h1 { margin-top: 18px; font-weight: 800; font-size: 68px; line-height: 1.06; letter-spacing: -0.01em; }
+  h1 em { font-style: normal; color: var(--amber); }
+  .sub { margin-top: 14px; font-size: 27px; color: var(--dim); line-height: 1.4; }
+  .tips { margin-top: 32px; display: flex; flex-direction: column; gap: 16px; }
+  .tip { display: flex; gap: 26px; background: rgba(14,26,46,.82); border: 1.5px solid var(--stroke); border-radius: 20px; padding: 20px 26px; }
+  .num { flex: 0 0 58px; height: 58px; border-radius: 16px; background: rgba(245,197,66,.12); border: 2px solid var(--amber); color: var(--amber); font-family: "Barlow Condensed"; font-weight: 700; font-size: 44px; display: flex; align-items: center; justify-content: center; }
+  .tip.warn .num { background: rgba(240,80,110,.12); border-color: var(--red); color: var(--red); }
+  .t { font-weight: 700; font-size: 31px; line-height: 1.2; }
+  .d { margin-top: 6px; font-size: 23px; line-height: 1.38; color: #C9D4E5; }
+  .path { display: inline-block; margin-top: 8px; font-family: "JetBrains Mono"; font-size: 18px; color: var(--cyan); background: rgba(79,227,240,.08); border: 1px solid rgba(79,227,240,.25); border-radius: 8px; padding: 6px 10px; line-height: 1.4; }
+  .scale { display: flex; gap: 10px; margin-top: 12px; font-family: "JetBrains Mono"; font-size: 20px; }
+  .scale span { padding: 6px 12px; border-radius: 8px; font-weight: 700; }
+  .good { background: rgba(61,220,151,.15); color: var(--green); }
+  .bad { background: rgba(240,80,110,.15); color: var(--red); }
+  .bonus { margin-top: 20px; font-size: 24px; color: var(--dim); line-height: 1.45; padding: 0 6px; }
+  .bonus b { color: var(--amber); }
+  .foot { position: absolute; left: 72px; right: 72px; bottom: 48px; gap: 30px; display: flex; justify-content: space-between; align-items: flex-end; font-size: 20px; color: #6F82A0; line-height: 1.5; }
+  .foot .cta { font-weight: 700; color: var(--text); font-size: 24px; }
+</style>
+</head>
+<body>
+  <div class="top">
+    <div class="series">HOW IT WORKS</div>
+    <div class="brand">@60secstack
+      <svg width="40" height="40" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="g1" x1="16" y1="16" x2="104" y2="104" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#38BDF8"/><stop offset="55%" stop-color="#22D3EE"/><stop offset="100%" stop-color="#10B981"/></linearGradient>
+          <linearGradient id="g2" x1="16" y1="40" x2="104" y2="90" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#0284C7"/><stop offset="50%" stop-color="#0D9488"/><stop offset="100%" stop-color="#059669"/></linearGradient>
+        </defs>
+        <g><path d="M18 72L60 92L102 72V84L60 104L18 84V72Z" fill="url(#g2)" stroke="url(#g1)" stroke-width="3.5" stroke-linejoin="round"/><path d="M60 52L102 72L60 92L18 72L60 52Z" fill="#0B0F19" stroke="url(#g1)" stroke-width="3.5" stroke-linejoin="round"/></g>
+        <g transform="translate(0 -20)"><path d="M18 72L60 92L102 72V84L60 104L18 84V72Z" fill="url(#g2)" stroke="url(#g1)" stroke-width="3.5" stroke-linejoin="round"/><path d="M60 52L102 72L60 92L18 72L60 52Z" fill="#0B0F19" stroke="url(#g1)" stroke-width="3.5" stroke-linejoin="round"/></g>
+        <g transform="translate(0 -40)"><path d="M18 72L60 92L102 72V84L60 104L18 84V72Z" fill="url(#g2)" stroke="url(#g1)" stroke-width="3.5" stroke-linejoin="round"/><path d="M60 52L102 72L60 92L18 72L60 52Z" fill="#0B0F19" stroke="url(#g1)" stroke-width="3.5" stroke-linejoin="round"/></g>
+      </svg>
+    </div>
+  </div>
+
+  <div class="kicker">SIGNAL · 5 TIPS</div>
+  <h1>Lift aur parking mein<br>call <em>kam kate</em></h1>
+  <p class="sub">Signal ko hum badal nahi sakte. Par phone ko sahi setting de sakte hain.</p>
+
+  <div class="tips">
+    <div class="tip">
+      <div class="num">1</div>
+      <div>
+        <div class="t">Wi-Fi calling on karo</div>
+        <div class="d">Jahan Wi-Fi pahunchta hai, wahan call tower ke bajaye internet se chalti hai. Jio aur Airtel dono support karte hain.</div>
+        <div class="path">Android: Settings → Network → SIM → Wi-Fi calling<br>iPhone: Settings → Mobile Data → Wi-Fi Calling</div>
+      </div>
+    </div>
+    <div class="tip">
+      <div class="num">2</div>
+      <div>
+        <div class="t">5G patchy hai? 4G/LTE chuno</div>
+        <div class="d">5G ki 3500 MHz deewar pe jaldi ruk jaati hai. 4G ka low band basement mein zyada door tak pahunchta hai.</div>
+        <div class="path">Android: Settings → SIM → Preferred network type → 4G/LTE</div>
+      </div>
+    </div>
+    <div class="tip">
+      <div class="num">3</div>
+      <div>
+        <div class="t">Bars pe mat jao, asli signal dekho</div>
+        <div class="d">Bars har phone company khud decide karti hai. Asli number dBm mein hota hai.</div>
+        <div class="path">Android: Settings → About phone → SIM status → Signal strength</div>
+        <div class="scale"><span class="good">−85 dBm achha</span><span class="bad">−115 se neeche: call ladkhadaati hai</span></div>
+      </div>
+    </div>
+    <div class="tip">
+      <div class="num">4</div>
+      <div>
+        <div class="t">Society ya office se baat karo</div>
+        <div class="d">Malls aur metro andar chhote antenna lagaate hain (in-building solution). TRAI ab buildings ko network ke liye 1 se 5 star deta hai. Operator se IBS ki request karo.</div>
+      </div>
+    </div>
+    <div class="tip warn">
+      <div class="num">5</div>
+      <div>
+        <div class="t">Signal booster mat khareedo</div>
+        <div class="d">Bina licence ke booster lagana gair-kaanooni hai, aur ye doosron ka network bhi bigaadta hai. DoT ne Delhi mein ek drive mein 140 booster hataaye the. Problem ho to operator ya TRAI ko complain karo.</div>
+      </div>
+    </div>
+  </div>
+
+  <p class="bonus"><b>Bonus:</b> zaroori call ho, to lift mein ghusne se pehle khatam karo, ya darwaze ke paas khade raho.</p>
+
+  <div class="foot">
+    <div>Sources: TRAI digital connectivity rating (Oct 2024) · DoT advisory on boosters · menu names vary by phone model</div>
+    <div class="cta">Reel dekho: @60secstack</div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,267 @@
+{
+ "fps": 30,
+ "duration": 77.498,
+ "frames": 2325,
+ "cues": {
+  "time": {
+   "t": 0.0,
+   "frame": 0,
+   "matched": true,
+   "word": "दिसंबर"
+  },
+  "vis50": {
+   "t": 2.7,
+   "frame": 81,
+   "matched": "manual",
+   "word": "पचास"
+  },
+  "landed": {
+   "t": 4.72,
+   "frame": 142,
+   "matched": true,
+   "word": "उतर"
+  },
+  "diverted": {
+   "t": 5.98,
+   "frame": 179,
+   "matched": "snapped",
+   "word": "जयपुर"
+  },
+  "same": {
+   "t": 7.12,
+   "frame": 214,
+   "matched": "manual",
+   "word": "Same"
+  },
+  "hidden": {
+   "t": 12.14,
+   "frame": 364,
+   "matched": true,
+   "word": "दिखता"
+  },
+  "runway": {
+   "t": 13.64,
+   "frame": 409,
+   "matched": true,
+   "word": "ख़ुद"
+  },
+  "beams": {
+   "t": 17.08,
+   "frame": 512,
+   "matched": true,
+   "word": "रेडियो"
+  },
+  "lr": {
+   "t": 19.38,
+   "frame": 581,
+   "matched": true,
+   "word": "लेफ़्ट"
+  },
+  "slope": {
+   "t": 20.96,
+   "frame": 629,
+   "matched": true,
+   "word": "तीन"
+  },
+  "centre": {
+   "t": 23.32,
+   "frame": 700,
+   "matched": true,
+   "word": "बराबर,"
+  },
+  "ils": {
+   "t": 27.12,
+   "frame": 814,
+   "matched": "manual",
+   "word": "आई"
+  },
+  "cat3b": {
+   "t": 29.22,
+   "frame": 877,
+   "matched": "manual",
+   "word": "कैट"
+  },
+  "autoland": {
+   "t": 30.8,
+   "frame": 924,
+   "matched": true,
+   "word": "ख़ुद"
+  },
+  "flare": {
+   "t": 31.66,
+   "frame": 950,
+   "matched": true,
+   "word": "नाक"
+  },
+  "rollout": {
+   "t": 33.14,
+   "frame": 994,
+   "matched": true,
+   "word": "सेंटर"
+  },
+  "three": {
+   "t": 35.28,
+   "frame": 1058,
+   "matched": "snapped",
+   "word": "दो-तीन"
+  },
+  "onefail": {
+   "t": 37.28,
+   "frame": 1118,
+   "matched": true,
+   "word": "एक"
+  },
+  "failop": {
+   "t": 41.1,
+   "frame": 1233,
+   "matched": "snapped",
+   "word": "fail-operational."
+  },
+  "keys": {
+   "t": 44.9,
+   "frame": 1347,
+   "matched": true,
+   "word": "तीन"
+  },
+  "krunway": {
+   "t": 45.92,
+   "frame": 1378,
+   "matched": "manual",
+   "word": "कैट"
+  },
+  "kplane": {
+   "t": 47.22,
+   "frame": 1417,
+   "matched": "manual",
+   "word": "कैट"
+  },
+  "kpilot": {
+   "t": 48.68,
+   "frame": 1460,
+   "matched": "manual",
+   "word": "कैट"
+  },
+  "divert": {
+   "t": 51.54,
+   "frame": 1546,
+   "matched": "manual",
+   "word": "डाइवर्ट."
+  },
+  "dgca": {
+   "t": 53.54,
+   "frame": 1606,
+   "matched": "manual",
+   "word": "डीजीसीए"
+  },
+  "fine": {
+   "t": 56.18,
+   "frame": 1685,
+   "matched": "manual",
+   "word": "तीस-तीस"
+  },
+  "callback": {
+   "t": 62.32,
+   "frame": 1870,
+   "matched": "manual",
+   "word": "पायलट"
+  },
+  "missing": {
+   "t": 63.22,
+   "frame": 1897,
+   "matched": true,
+   "word": "तीन"
+  },
+  "yours": {
+   "t": 66.36,
+   "frame": 1991,
+   "matched": "snapped",
+   "word": "एयरपोर्ट"
+  },
+  "twenty": {
+   "t": 67.54,
+   "frame": 2026,
+   "matched": true,
+   "word": "बीस"
+  },
+  "fuel": {
+   "t": 69.1,
+   "frame": 2073,
+   "matched": true,
+   "word": "फ़्यूल"
+  },
+  "queue": {
+   "t": 69.84,
+   "frame": 2095,
+   "matched": "snapped",
+   "word": "लाइन"
+  },
+  "jaipur": {
+   "t": 71.42,
+   "frame": 2143,
+   "matched": "snapped",
+   "word": "जयपुर"
+  },
+  "comment": {
+   "t": 72.1,
+   "frame": 2163,
+   "matched": true,
+   "word": "कमेंट"
+  },
+  "brand": {
+   "t": 73.2,
+   "frame": 2196,
+   "matched": true,
+   "word": "This"
+  }
+ },
+ "beats": {
+  "b1": {
+   "t": 0.0,
+   "frame": 0,
+   "matched": true,
+   "word": "दिसंबर"
+  },
+  "b2": {
+   "t": 9.6,
+   "frame": 288,
+   "matched": true,
+   "word": "क्योंकि"
+  },
+  "b3": {
+   "t": 14.86,
+   "frame": 446,
+   "matched": true,
+   "word": "उसके"
+  },
+  "b4": {
+   "t": 27.76,
+   "frame": 833,
+   "matched": true,
+   "word": "दिल्ली"
+  },
+  "b5": {
+   "t": 41.76,
+   "frame": 1253,
+   "matched": true,
+   "word": "अब"
+  },
+  "b6": {
+   "t": 60.2,
+   "frame": 1806,
+   "matched": true,
+   "word": "अगली"
+  },
+  "b7": {
+   "t": 65.56,
+   "frame": 1967,
+   "matched": true,
+   "word": "अब"
+  },
+  "sign": {
+   "t": 73.2,
+   "frame": 2196,
+   "matched": true,
+   "word": "This"
+  }
+ }
+}

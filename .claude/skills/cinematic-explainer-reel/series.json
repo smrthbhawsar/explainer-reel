@@ -1,0 +1,50 @@
+{
+  "_note": "The channel's own series (same names as src/reels/covers.json). Header shows the series name only (no EP); the episode number is tracked here. Bump 'next' after a reel is rendered. 'voice' = the chosen ElevenLabs voice name/ID, reused on every reel.",
+  "voice": {
+    "name": "Viraj - rich, confident and expressive",
+    "id": "3AMU7jXQuQa3oRvRqUmb",
+    "url": "https://elevenlabs.io/voices/3AMU7jXQuQa3oRvRqUmb",
+    "model": "Eleven v4"
+  },
+  "signOff": "This is Sixty Sec Stack. The tech behind everyday things.",
+  "series": {
+    "HOW IT WORKS": {
+      "next": 7,
+      "for": "how an everyday product/system really works (UPI, FASTag, Tatkal, lift call drops). EP 1-3 = UPI, FASTag, Tatkal (made before this skill)"
+    },
+    "AI ARCHITECTURE": {
+      "next": 4,
+      "for": "how an AI product works (RAG, MCP, scam detection = EP 1-3, made before this skill)"
+    },
+    "CRICKET TECH": {
+      "next": 3,
+      "for": "tech behind cricket (DRS = EP 1, UltraEdge = EP 2)"
+    }
+  },
+  "episodes": [
+    {
+      "slug": "lift-call-drop",
+      "series": "HOW IT WORKS",
+      "number": 4,
+      "date": "2026-11-28",
+      "composition": "LiftCallDropReel",
+      "version": "B (promise + SIGNAL DM)"
+    },
+    {
+      "slug": "delhi-fog-landing",
+      "series": "HOW IT WORKS",
+      "number": 5,
+      "date": "2026-11-28",
+      "composition": "FogLandingReel",
+      "version": "A (calm investigator)"
+    },
+    {
+      "slug": "contactless-tap",
+      "series": "HOW IT WORKS",
+      "number": 6,
+      "date": "2026-12-07",
+      "composition": "ContactlessTapReel",
+      "version": "B (promise + 4 locks, no DM CTA)"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+Tank full hote hi nozzle khud ruk jaata hai — kaise? Andar koi sensor nahi.
+Na chip, na wire, na battery.
+Nozzle ko khol ke dekho.
+Andar petrol ka raasta achanak patla ho jaata hai.
+Patle raaste mein petrol tez bhaagta hai, aur pressure gir jaata hai.
+Ise kehte hain Venturi effect. Yahan ek khinchaav banta hai — vacuum.
+Par ye vacuum kuch kheenchta kyun nahi?
+Yahan se ek patli si air tube, nozzle ki nok tak jaati hai.
+Nok pe ek chhota sa chhed hai. Usse hawa aati rehti hai, aur vacuum bharta rehta hai.
+Jab tak chhed khula hai, petrol behta rehta hai.
+Ab asli khel dekho.
+Tank bharta hai, petrol neck tak chadhta hai, aur nok ka chhed doob jaata hai.
+Hawa band. Vacuum ek pal mein badh jaata hai.
+Wo rubber diaphragm ko kheench leta hai, latch chhoot jaata hai, aur spring valve band kar deta hai.
+Wahi hai click.
+Isiliye kabhi kabhi adhe tank pe bhi click ho jaata hai.
+Jhaag uchhal kar chhed dhak deta hai. Nozzle ko lagta hai, tank full.
+Matlab nozzle petrol nahi dekhta. Wo bas apni saans rukne ka intezaar karta hai.
+Isiliye bina kisi sensor ke —

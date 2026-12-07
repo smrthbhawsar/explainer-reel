@@ -1,0 +1,19 @@
+# one-percent-battery · HOW IT WORKS · LOCKED 2026-12-04 (Version A, calm investigator)
+# {b:id} = beat start, {c:id} = on-screen cue fires on the next spoken word.
+# Numbers written the way they should be spoken; screen labels use the real forms (1%, 4.2V, 2–4%).
+
+{b:b1}{c:phone}तुम्हारा फ़ोन battery के बारे में {c:jhoot}झूठ बोलता है. स्क्रीन पे {c:one}एक percent है… और फ़ोन {c:twenty}बीस मिनट से चल रहा है. {c:kyun}क्यों?
+
+{b:b2}सबको लगता है फ़ोन battery को {c:tank}fuel tank की तरह नापता है. पर battery के अंदर कोई {c:nometer}meter होता ही नहीं. फ़ोन को सिर्फ़ {c:voltage}voltage दिखता है.
+
+{b:b3}और voltage {c:dhokha}धोखा देता है. फ़ुल battery {c:v42}चार पॉइंट दो volt, ख़ाली लगभग {c:v30}तीन volt. पर बीच में curve इतना {c:flat}flat है, कि तीन पॉइंट छह से तीन पॉइंट नौ volt के बीच {c:half}आधी battery निकल जाती है.
+
+{b:b4}इसलिए फ़ोन में एक छोटी {c:chip}chip हर milliamp गिनती है — {c:in}कितना आया, {c:out}कितना गया. इसे कहते हैं {c:gauge}Fuel Gauge. पर ये भी {c:andaza}अंदाज़ा है, और अंदाज़े में {c:error}error होता है.
+
+{b:b5}तो error का इलाज? तुम्हारा {c:zero}ज़ीरो percent असली ज़ीरो है ही नहीं. नीचे {c:reserve}दो से चार percent छुपा के रखा जाता है. ताकि gauge ग़लत हो, तब भी फ़ोन {c:safe}safely बंद हो, और {c:cell}cell ख़राब न हो. इसे कहते हैं {c:rc}Reserve Capacity.
+
+{b:b6}{c:twist}अब एक twist. नीचे आते ही फ़ोन ख़ुद बदल जाता है. {c:lpm}Low Power Mode — {c:bright}brightness कम, {c:bg}background apps बंद. अब हर percent पहले से कहीं {c:slow}धीरे गिरता है.
+
+{b:b7}{c:bed}अगली बार एक percent पे फ़ोन चल रहा हो, तो याद रखना — वो झूठ नहीं, तुम्हारी battery का {c:cushion}safety cushion है.
+
+{b:b8}अब {c:yours}fuel gauge तुम्हारा है. {c:optA}Reserve हटाओ, तो फ़ोन आख़िरी बूंद तक चलेगा, पर battery {c:old}जल्दी बूढ़ी होगी. {c:optB}Reserve रखो, तो नंबर थोड़ा {c:lie}झूठ बोलेगा. {c:choose}तुम क्या चुनोगे?

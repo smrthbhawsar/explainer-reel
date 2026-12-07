@@ -61,6 +61,13 @@ Roman-script Hinglish: Hindi grammar, English tech terms. Conversational, "tum" 
 **Read `.claude/skills/hinglish-explainer-reel/references/hooks.md` before writing** — it has the
 hook formulas, re-hook lines and ending rules. The hook decides whether anyone watches the rest.
 
+**Also read `.claude/skills/hinglish-explainer-reel/references/script-styles.md`** — it has the
+engagement styles (Loop Ending, Debate, Comment Keyword/ManyChat, Next-Episode Vote, Your Story,
+optional Save Frame). Every script uses one style. **No spoken CTA anywhere in the voiceover**
+(a mid-video "comment mein batao" at ~70% made views drop there): the last line is the
+engagement question/loop, the explicit ask lives in the caption + pinned comment, and nothing
+recaps after the payoff.
+
 Structure (one or two short sentences per beat; each beat becomes one scene):
 
 1. **Hook (0–3s)** — the very first sentence: ≤ 12 words, one surprising concrete specific,
@@ -70,8 +77,10 @@ Structure (one or two short sentences per beat; each beat becomes one scene):
 3. **Introduce the concept** — "Yahin aata hai X —" + full form if it's an acronym.
 4. **One-line analogy** — "Simple bhasha mein: …"
 5. **How it works** — 2–3 concrete steps ("Pehle…", "Jab tum…", "Phir…").
-6. **Payoff / contrast** — what you avoid ("Na …, na …").
-7. **Punchline** — short closer that calls back to the hook's specific and restates the idea.
+6. **Payoff / contrast** — the twist, or what you avoid ("Na …, na …").
+7. **Ending** — per the chosen style: a half-line that loops into the hook, a provocative closing
+   question (two sides, ≤ 12 words),
+   or a next-episode tease. Never a calm recap/summary line (that's where viewers swipe away).
 
 Between beats, place **re-hook lines** every 10–15 s ("Lekin asli twist yahan hai.", "Aur ye
 toh sirf pehla step tha.") — 2–3 in a Standard reel, 3–5 in an Extended one; never repeated, ≤ 8 words each.
@@ -86,13 +95,18 @@ Writing rules (these matter for ElevenLabs *and* for caption alignment):
 Deliver to the user:
 0. **3 hook options** (different formulas from hooks.md), recommended one marked; the script
    uses the recommended one. Offer to swap before they record.
-1. The script in a single plain ```text block (ready to paste into ElevenLabs).
+1. **Two script versions in two different styles** (script-styles.md → "How to ask"), each in its
+   own plain ```text block ready to paste into ElevenLabs, recommended one marked, with: style,
+   ending line(s), the caption/pinned-comment ask, Save Frame yes/no, ManyChat yes/no (+ keyword and
+   giveaway). Then ask **"Which script should we go with — Version 1 or Version 2?"** and wait.
 2. Word count + estimated duration + length tier (and the one-line reason if Extended / the split if Series).
 3. Suggested ElevenLabs settings: model *Eleven Multilingual v2*, an Indian-English/Hindi voice,
    Stability ~45–55, Similarity ~75, Style 0–15, Speed 1.0 (pace is set after upload; see Stage 3).
 4. The keyword list.
 
-Save the exact script to `public/<slug>/script.txt` (one sentence per line is fine).
+After the user picks a version, save that exact script to `public/<slug>/script.txt` (one
+sentence per line is fine) and note the chosen style — the composition (ask card, save frame,
+loop-matching last frame) and the publish kit (caption ask, ManyChat setup) depend on it.
 
 ## Stage 3 — Ask for the audio
 
@@ -231,6 +245,10 @@ import { <ReelId>, DURATION as <SLUG>_DURATION } from "./reels/<ReelId>";
 - **Visual hook:** the first frame already shows the most intriguing visual — no fade-in, no slow
   intro; something new on screen every 2–3 s in the first 10 s; the hook's key word gets a visual
   beat (see hooks.md §5).
+- **Engagement beats** (script-styles.md → "Composition notes"): no mid-reel comment card; the
+  closing question may show its two options big on its last word; a Comment Keyword reel shows a
+  silent keyword chip in the last ~3 s; a Save Frame card if the style uses one; for loop
+  endings the last scene ends on the hook visual's framing, with no fade-out and no hold after the last word.
 - Every element that appears must be tied to the word that introduces it (`F("...")`), a few frames early
   at most. A scene should keep evolving — avoid >4 s with nothing moving.
 
@@ -253,8 +271,9 @@ on the active word. **Subtitles are never underlined** (no `textDecoration`), in
 4. Build the **publish kit** (always, with every render): follow
    `.claude/skills/hinglish-explainer-reel/references/publish-kit.md`. Add the reel to
    `src/reels/covers.json`, run `npm run publish-kit -- <slug>`, check the cover and grid preview,
-   and write `renders/<slug>/caption.txt` for Instagram (hook line, value bullets, one engagement
-   prompt, the follow line, 5 hashtags) and `renders/<slug>/youtube.txt` for YouTube Shorts (search-friendly
+   and write `renders/<slug>/caption.txt` for Instagram (hook line, value bullets, the engagement
+   prompt matching the in-video ask, the follow line, 5 hashtags), `renders/<slug>/pinned-comment.txt`,
+   and `renders/<slug>/manychat.txt` if the style is Comment Keyword and `renders/<slug>/youtube.txt` for YouTube Shorts (search-friendly
    title, description with a Subscribe line, keyword line, 3 hashtags starting with #shorts).
 5. Report to the user: the `renders/<slug>.mp4` path, duration, the scene/timing table, the sound
    cues (frame → sound, any newly downloaded sounds), and the

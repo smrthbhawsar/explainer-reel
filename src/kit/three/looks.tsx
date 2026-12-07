@@ -14,8 +14,10 @@ import type { CaptionVariant } from "../StylishCaptions";
  *   neon     — dark navy, fog, glowing cyan/orange light (ref: casino fish-tank reel)
  *   studio   — black studio, strip lights, glossy metal, product/mechanical cutaways (ref: Porsche reel)
  *   tactical — foggy grey city, desaturated, yellow HUD tags (ref: Call of Duty Ricochet reel)
+ *   clinical — bright mint-white lab, soft shadowless light, coral/teal accents
+ *              (skincare, human biology, everyday science)
  */
-export type LookId = "clay" | "neon" | "studio" | "tactical";
+export type LookId = "clay" | "neon" | "studio" | "tactical" | "clinical";
 
 export type Look = {
   id: LookId;
@@ -112,6 +114,24 @@ export const LOOKS: Record<LookId, Look> = {
     header: "tag",
     vignette: 0.45,
     fov: 40,
+  },
+  clinical: {
+    id: "clinical",
+    bg: "#F2F5F4",
+    fog: [18, 48],
+    base: ["#4A5D5E", "#9DB2B0", "#FFFFFF"],
+    accent: {
+      primary: "#FF5A5F", // Coral — active molecules, UV rays, inflammation, clogged pores
+      secondary: "#00A896", // Clinical teal — hydration, barrier repair, healthy state
+      good: "#10B981",
+      bad: "#E11D48",
+    },
+    ink: "#162426",
+    plate: "rgba(255, 255, 255, 0.92)",
+    caption: "pill",
+    callout: "leader",
+    header: "stages",
+    fov: 38,
   },
 };
 
@@ -276,6 +296,62 @@ const TacticalWorld: React.FC<{ look: Look }> = ({ look }) => (
   </>
 );
 
+const ClinicalWorld: React.FC<{ look: Look }> = ({ look }) => (
+  <>
+    <hemisphereLight args={["#FFFFFF", "#DCE5E2", 1.3]} />
+    {/* Soft warm key. */}
+    <directionalLight
+      position={[-5, 14, 8]}
+      intensity={1.8}
+      color="#FFFDF9"
+      castShadow
+      shadow-mapSize={[2048, 2048]}
+      shadow-camera-left={-16}
+      shadow-camera-right={16}
+      shadow-camera-top={12}
+      shadow-camera-bottom={-12}
+      shadow-bias={-0.0004}
+    />
+    {/* Cool rim: separates translucent/glossy biological forms from the light background. */}
+    <directionalLight position={[6, 6, -8]} intensity={0.7} color="#CBE8E4" />
+    {/* Procedural reflections (no HDR download) so droplets, membranes and glass get highlights. */}
+    <Environment resolution={256} frames={1}>
+      <Lightformer
+        form="rect"
+        intensity={2}
+        position={[0, 6, 2]}
+        rotation={[Math.PI / 2, 0, 0]}
+        scale={[10, 4, 1]}
+      />
+      <Lightformer
+        form="rect"
+        intensity={1.2}
+        color="#E6F4F1"
+        position={[-6, 3, 3]}
+        rotation={[0, Math.PI / 2, 0]}
+        scale={[6, 3, 1]}
+      />
+    </Environment>
+    <mesh rotation={[-Math.PI / 2, 0, 0]} receiveShadow>
+      <planeGeometry args={[200, 200]} />
+      <meshStandardMaterial color={look.bg} roughness={0.95} />
+    </mesh>
+    <Grid
+      position={[0, 0.002, 0]}
+      args={[60, 60]}
+      cellSize={1}
+      cellThickness={0.4}
+      cellColor="#E1E8E6"
+      sectionSize={5}
+      sectionThickness={0.8}
+      sectionColor="#D1DCD9"
+      fadeDistance={36}
+      fadeStrength={1.6}
+      infiniteGrid
+    />
+  </>
+);
+
 /**
  * Background, fog, lights and floor for a look. Put it inside <ThreeCanvas shadows>.
  * Pass `floor={false}` to keep only background, fog and lights (e.g. for a custom set).
@@ -289,6 +365,7 @@ export const LookEnvironment: React.FC<{ look: Look; floor?: boolean }> = ({
     neon: NeonWorld,
     studio: StudioWorld,
     tactical: TacticalWorld,
+    clinical: ClinicalWorld,
   }[look.id];
   return (
     <>

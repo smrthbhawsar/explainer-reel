@@ -38,3 +38,4 @@ Pixabay Content License — free for commercial and personal use, no attribution
 | pop-sharp.mp3 | pop | Sharp Pop — CreatorsHome (328170) | 1.02s | 0s | Labels / callouts appearing |
 | pop-minimal.mp3 | pop | Clean Minimal Pop — DRAGON-STUDIO (467466) | 1.63s | 0.15s | Subtle UI / list items |
 | pop-bubble.mp3 | pop | Bubble Pop 06 — Universfield (351337) | 1.06s | 0.1s | Playful pops, icons appearing |
+| click-latch.mp3 | pop | Cassette Recorder Stop Button – Mechanical Click Sound — arunangshubanerjee (359987) | 0.6s | 0.35s | Mechanical latch snap (nozzle auto shut-off click) |

@@ -10,6 +10,8 @@ checked. Both skills (2D and 3D) use this.
 | Profile grid preview | `renders/grid-preview.png` | All reels in posting order, newest first, as the profile will look |
 | Instagram caption + hashtags | `renders/<slug>/caption.txt` | Paste as the post caption |
 | YouTube Shorts title + description | `renders/<slug>/youtube.txt` | Paste into the Short's title and description |
+| Pinned comment | `renders/<slug>/pinned-comment.txt` | Post as the first comment right after publishing, then pin it |
+| ManyChat setup (Comment Keyword style only) | `renders/<slug>/manychat.txt` | Configure the keyword → DM automation before posting |
 
 ## 1. Add the cover entry
 
@@ -65,12 +67,17 @@ Hinglish, same "tum" voice as the script, roughly 600–900 characters:
 2. **3–5 short lines of value:** the mechanism in steps, one emoji bullet each. Facts must match
    the script exactly; no new claims.
 3. **Payoff line:** the punchline or "Na …, na …" contrast.
-4. **One engagement prompt:** pick one per reel and vary it across posts: save ("Save karo 📌 —
-   interview mein kaam aayega"), share ("us dost ko bhejo jo…"), or comment ("Kaunsa … ? 👇").
+4. **One engagement prompt** — the explicit ask the video deliberately doesn't speak (the
+   chosen style in `script-styles.md`): the video's closing question / A-vs-B / KEYWORD /
+   next-episode options, ending in 👇.
+   Add "Save karo 📌" only if the reel has a Save Frame; a share line ("us dost ko bhejo jo…")
+   is fine as a second, shorter line for Your Story topics.
 5. **Follow line, always this:** `Follow @60secstack — har tech, sirf sixty seconds mein ⚡`
-6. **Blank line, then exactly 5 hashtags** (Instagram's current limit). Mix: 1–2 topic tags
-   (#UPI, #RAG), 1 category (#SystemDesign / #HowItWorks / #AIExplained), 1 broad
-   (#TechExplained / #GenerativeAI), and always `#HinglishTech`.
+6. **Blank line, then exactly 5 hashtags** (Instagram's current limit). Mix: 2–3 topic tags
+   with a real audience (#UPI, #RAG, #IRCTC, #IndianRailways), 1 category (#SystemDesign /
+   #HowItWorks / #AIExplained), 1 broad (#TechExplained / #GenerativeAI). Don't use
+   `#HinglishTech` or other branding-only tags nobody browses — every slot should be a tag
+   people actually search or follow.
 
 ## 4. Write `renders/<slug>/youtube.txt` (YouTube Shorts)
 
@@ -98,7 +105,33 @@ DESCRIPTION
   - **exactly 3 hashtags**, `#shorts` first, then the topic tag and one category/broad tag
     (YouTube shows the first 3 above the title).
 
-## 5. Report to the user
+## 5. Write `renders/<slug>/pinned-comment.txt`
 
-Give the paths (cover, grid, grid preview, caption.txt, youtube.txt) and show the cover and the
-grid preview images. Paste the Instagram caption and the YouTube title in the reply so they can copy them.
+One or two lines in the channel's voice that carry the ask (the video's closing question) so commenting feels easy:
+the same question / A-vs-B options / KEYWORD, plus a starter answer from us when it helps
+("Mera vote: B 🏏 — tumhara?"). No hashtags, no links. Remind the user to reply to as many
+comments as possible in the first hour.
+
+## 6. Write `renders/<slug>/manychat.txt` (Comment Keyword style only)
+
+```text
+TRIGGER KEYWORD
+<KEYWORD>   (comments on this reel only)
+
+PUBLIC REPLY (auto, to the comment)
+<short Hinglish line, e.g. "DM check karo 📩">
+
+DM MESSAGE
+<2–3 lines Hinglish + the link/file placeholder: [GIVEAWAY LINK]>
+
+GIVEAWAY CONTENTS
+<what the PDF/sheet/snippet must contain — bullet list, matching the script's claim>
+```
+
+Tell the user the giveaway must exist and the automation must be live **before** the reel is posted.
+
+## 7. Report to the user
+
+Give the paths (cover, grid, grid preview, caption.txt, youtube.txt, pinned-comment.txt, and
+manychat.txt if used) and show the cover and the grid preview images. Paste the Instagram caption,
+the pinned comment and the YouTube title in the reply so they can copy them.

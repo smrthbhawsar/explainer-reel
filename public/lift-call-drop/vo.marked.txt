@@ -1,0 +1,23 @@
+# lift-call-drop · HOW IT WORKS · LOCKED 2026-11-28 (Version B v2) · TRIMMED to <90 s (heartbeat + callback cut, short CTA)
+# {b:id} = beat start, {c:id} = on-screen cue fires on the next spoken word.
+# Everyday loanwords in Devanagari (Indian pronunciation); tech terms in Latin (spoken as English).
+
+{b:b1}{c:door}लिफ़्ट का दरवाज़ा बंद हुआ, और मम्मी की आवाज़ टूटने लगी. {c:hello}हैलो? हैलो? तीसरे {c:floor3}फ़्लोर तक {c:cut}कॉल कट गई. पर कॉल तुरंत नहीं कटती. उस {c:twosec}दो सेकंड में फ़ोन के अंदर एक पूरी जंग चलती है.
+
+{b:b2}सबको लगता है लिफ़्ट में नेटवर्क चला जाता है. पर {c:tower}टावर वहीं है. तुम्हारी आवाज़ आनी बंद हुई. {c:question}तुम चुप हो, या ग़ायब?
+
+{b:b3}पहले, सिग्नल रुका क्यों. लिफ़्ट {c:steel}स्टील का बंद डब्बा है, और radio waves मेटल पे ही {c:bounce}अटक जाती हैं. इसे कहते हैं {c:faraday}Faraday cage.
+
+{b:b5}और असली कमज़ोरी तुम्हारी तरफ़ है. {c:towerloud}टावर ऊँची आवाज़ में बोलता है, तुम्हारा फ़ोन सिर्फ़ {c:watt}ज़ीरो पॉइंट टू watt में. {c:down}मम्मी की आवाज़ तुम तक आ जाती है, {c:uplink}तुम्हारी टावर तक नहीं.
+
+{b:b6}तो नेटवर्क {c:design}कॉल कब काटे? सिग्नल गिरते ही काट दे, तो {c:opt1}हर पिलर के पीछे कॉल कटेगी. कभी न काटे, तो तुम लिफ़्ट से निकल के भी {c:opt2}ख़ाली लाइन पे हैलो बोलोगे.
+
+{b:b7}इसलिए फ़ोन वही करता है जो तुम करते हो: {c:hello2}दो तीन बार हैलो, थोड़ा इंतज़ार, फिर फ़ोन रखना. कुछ बार {c:count}लगातार सिग्नल समझ नहीं आया, तो एक {c:timer}टाइमर शुरू. सिग्नल {c:recover}लौट आया, तो टाइमर रुक जाता है. टाइमर ख़त्म, तो {c:fail}लिंक टूट गया. इसे कहते हैं {c:rlf}radio link failure.
+
+{b:b8}पर फ़ोन तब भी हार नहीं मानता, {c:reconnect}नया कनेक्शन माँगता है. दरवाज़ा वक़्त पे {c:doorsopen}खुला, तो कॉल {c:saved}बच जाती है.
+
+
+
+{b:b12}{c:tips}पाँच practical tips चाहिए? Follow करो और comment करो {c:keyword}SIGNAL. DM में भेजता हूँ.
+
+{b:sign}{c:brand}This is Sixty Sec Stack. The tech behind everyday things.

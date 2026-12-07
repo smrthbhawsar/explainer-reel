@@ -557,7 +557,7 @@ const World: React.FC = () => {
 
       {/* decision: in-line strip, pitching / impact / wickets markers */}
       {strip > 0.01 && (
-        <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.015, 0]}>
+        <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.06, 0]}>
           <planeGeometry args={[20.12, 0.229]} />
           <meshBasicMaterial color={C.lime} transparent opacity={strip} depthWrite={false} />
         </mesh>

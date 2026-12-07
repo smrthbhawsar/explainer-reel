@@ -1,17 +1,22 @@
 # Sound effects (both reel skills)
 
-Every reel gets a sound-effects layer. Kit: `src/kit/SoundEffects.tsx`. Sounds: `public/sfx/`
+Every reel gets a sound-effects layer — a sparse one. Kit: `src/kit/SoundEffects.tsx`. Sounds: `public/sfx/`
 (listed in `public/sfx/library.json`, credits in `public/sfx/CREDITS.md`). `npm run sfx -- list`
 shows what's available by kind.
 
-## Default recipe (do this for every reel)
+## Default recipe — sparse, only where it suits (user feedback 2026-11-28)
+
+Too many effects irritate viewers. **Don't put a sound on every cut or every label.** Pick the
+moments that earn one; silence is the default.
 
 | Moment | Sound | How |
 |---|---|---|
-| 3D camera-angle change | whoosh, size picked by camera travel | `cutCues(SHOTS)` |
-| 2D scene change | rotating whooshes | `sceneCues(SCENES)` |
-| Label / callout / tag / card appears | `pop-sharp` (default) | `popCues(frames, { avoid: CUTS })` |
+| Big camera move between sections/stations (not every reframe or push-in) | whoosh, size picked by camera travel | `cutCues(SHOTS)` filtered to the chosen moves, e.g. `cutCues(SHOTS).filter((c) => BIG_MOVES.includes(c.at))` or build from a `SECTION_SHOTS` subset |
+| 2D section change (not every scene) | rotating whooshes | `sceneCues(SECTION_BOUNDARIES)` |
+| A few key reveals only (2–4 per reel: the hero label, the twist, the payoff card) | `pop-sharp` / `pop-light` | `popCues([F("…"), …], { avoid: CUTS })` |
 | The payoff line (one per reel) | `riser-short` (vol 0.8) + `impact-zoom` on the same frame | manual cues at `F("<payoff word>")` |
+
+Rough budget for a 60–90 s reel: ~4–7 whooshes, 2–4 pops, 1 riser+impact, ≤ 2 topic accents.
 
 Rules:
 - **Restraint.** At most one impact (+ its riser) per reel. Pops only for things that *appear*,
@@ -27,10 +32,10 @@ Rules:
 ```tsx
 import { cutCues, popCues, SfxCue, SoundEffects } from "../kit/SoundEffects"; // + sceneCues for 2D
 
-const CUTS = cutCues(SHOTS);                 // 2D: const CUTS = sceneCues(SCENES);
+const CUTS = cutCues(SECTION_SHOTS);         // only the big section moves; 2D: sceneCues(SECTION_BOUNDARIES)
 const SFX: SfxCue[] = [
   ...CUTS,
-  ...popCues(CALLOUTS.map((c) => c.from), { avoid: CUTS }),   // 2D: the F("…") frames tags/cards pop in
+  ...popCues([F("<hero label>"), F("<twist>")], { avoid: CUTS }),   // 2–4 key reveals, not every label
   { at: F("<payoff word>"), sound: "riser-short", volume: 0.8 },
   { at: F("<payoff word>"), sound: "impact-zoom" },
 ];

@@ -1,0 +1,219 @@
+{
+ "fps": 30,
+ "duration": 75.168,
+ "frames": 2256,
+ "cues": {
+  "plane": {
+   "t": 0.0,
+   "frame": 0,
+   "matched": "hook-v2"
+  },
+  "vis50": {
+   "t": 3.14,
+   "frame": 94,
+   "matched": "hook-v2"
+  },
+  "diverted": {
+   "t": 6.52,
+   "frame": 196,
+   "matched": "hook-v2"
+  },
+  "same": {
+   "t": 7.54,
+   "frame": 226,
+   "matched": "hook-v2"
+  },
+  "kyun": {
+   "t": 9.64,
+   "frame": 289,
+   "matched": "hook-v2"
+  },
+  "runway": {
+   "t": 11.31,
+   "frame": 339,
+   "matched": "shifted-v1"
+  },
+  "beams": {
+   "t": 14.75,
+   "frame": 442,
+   "matched": "shifted-v1"
+  },
+  "lr": {
+   "t": 17.05,
+   "frame": 511,
+   "matched": "shifted-v1"
+  },
+  "slope": {
+   "t": 18.63,
+   "frame": 559,
+   "matched": "shifted-v1"
+  },
+  "centre": {
+   "t": 20.99,
+   "frame": 630,
+   "matched": "shifted-v1"
+  },
+  "ils": {
+   "t": 24.79,
+   "frame": 744,
+   "matched": "shifted-v1"
+  },
+  "cat3b": {
+   "t": 26.89,
+   "frame": 807,
+   "matched": "shifted-v1"
+  },
+  "autoland": {
+   "t": 28.47,
+   "frame": 854,
+   "matched": "shifted-v1"
+  },
+  "flare": {
+   "t": 29.33,
+   "frame": 880,
+   "matched": "shifted-v1"
+  },
+  "rollout": {
+   "t": 30.81,
+   "frame": 924,
+   "matched": "shifted-v1"
+  },
+  "three": {
+   "t": 32.95,
+   "frame": 989,
+   "matched": "shifted-v1"
+  },
+  "onefail": {
+   "t": 34.95,
+   "frame": 1048,
+   "matched": "shifted-v1"
+  },
+  "failop": {
+   "t": 38.77,
+   "frame": 1163,
+   "matched": "shifted-v1"
+  },
+  "keys": {
+   "t": 42.57,
+   "frame": 1277,
+   "matched": "shifted-v1"
+  },
+  "krunway": {
+   "t": 43.59,
+   "frame": 1308,
+   "matched": "shifted-v1"
+  },
+  "kplane": {
+   "t": 44.89,
+   "frame": 1347,
+   "matched": "shifted-v1"
+  },
+  "kpilot": {
+   "t": 46.35,
+   "frame": 1390,
+   "matched": "shifted-v1"
+  },
+  "divert": {
+   "t": 49.21,
+   "frame": 1476,
+   "matched": "shifted-v1"
+  },
+  "dgca": {
+   "t": 51.21,
+   "frame": 1536,
+   "matched": "shifted-v1"
+  },
+  "fine": {
+   "t": 53.85,
+   "frame": 1615,
+   "matched": "shifted-v1"
+  },
+  "callback": {
+   "t": 59.99,
+   "frame": 1800,
+   "matched": "shifted-v1"
+  },
+  "missing": {
+   "t": 60.89,
+   "frame": 1827,
+   "matched": "shifted-v1"
+  },
+  "yours": {
+   "t": 64.03,
+   "frame": 1921,
+   "matched": "shifted-v1"
+  },
+  "twenty": {
+   "t": 65.21,
+   "frame": 1956,
+   "matched": "shifted-v1"
+  },
+  "fuel": {
+   "t": 66.77,
+   "frame": 2003,
+   "matched": "shifted-v1"
+  },
+  "queue": {
+   "t": 67.51,
+   "frame": 2025,
+   "matched": "shifted-v1"
+  },
+  "jaipur": {
+   "t": 69.09,
+   "frame": 2073,
+   "matched": "shifted-v1"
+  },
+  "comment": {
+   "t": 69.77,
+   "frame": 2093,
+   "matched": "shifted-v1"
+  },
+  "brand": {
+   "t": 70.87,
+   "frame": 2126,
+   "matched": "shifted-v1"
+  }
+ },
+ "beats": {
+  "b1": {
+   "t": 0.0,
+   "frame": 0,
+   "matched": "hook-v2"
+  },
+  "b2": {
+   "t": 11.06,
+   "frame": 332,
+   "matched": "hook-v2"
+  },
+  "b3": {
+   "t": 12.53,
+   "frame": 376,
+   "matched": "shifted-v1"
+  },
+  "b4": {
+   "t": 25.43,
+   "frame": 763,
+   "matched": "shifted-v1"
+  },
+  "b5": {
+   "t": 39.43,
+   "frame": 1183,
+   "matched": "shifted-v1"
+  },
+  "b6": {
+   "t": 57.87,
+   "frame": 1736,
+   "matched": "shifted-v1"
+  },
+  "b7": {
+   "t": 63.23,
+   "frame": 1897,
+   "matched": "shifted-v1"
+  },
+  "sign": {
+   "t": 70.87,
+   "frame": 2126,
+   "matched": "shifted-v1"
+  }
+ }
+}

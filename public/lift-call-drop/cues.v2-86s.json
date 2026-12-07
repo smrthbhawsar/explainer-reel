@@ -1,0 +1,237 @@
+{
+ "fps": 30,
+ "duration": 85.73,
+ "frames": 2572,
+ "cues": {
+  "door": {
+   "t": 0.0,
+   "frame": 0,
+   "matched": true,
+   "word": "लिफ़्ट"
+  },
+  "hello": {
+   "t": 3.58,
+   "frame": 107,
+   "matched": true,
+   "word": "हैलो?"
+  },
+  "floor3": {
+   "t": 6.08,
+   "frame": 182,
+   "matched": true,
+   "word": "फ़्लोर"
+  },
+  "cut": {
+   "t": 6.54,
+   "frame": 196,
+   "matched": true,
+   "word": "कॉल"
+  },
+  "twosec": {
+   "t": 9.66,
+   "frame": 290,
+   "matched": true,
+   "word": "दो"
+  },
+  "tower": {
+   "t": 16.1,
+   "frame": 483,
+   "matched": true,
+   "word": "टावर"
+  },
+  "question": {
+   "t": 18.86,
+   "frame": 566,
+   "matched": true,
+   "word": "तुम"
+  },
+  "steel": {
+   "t": 23.98,
+   "frame": 719,
+   "matched": true,
+   "word": "स्टील"
+  },
+  "bounce": {
+   "t": 27.12,
+   "frame": 814,
+   "matched": true,
+   "word": "अटक"
+  },
+  "faraday": {
+   "t": 28.94,
+   "frame": 868,
+   "matched": "manual",
+   "word": "Faraday"
+  },
+  "towerloud": {
+   "t": 32.18,
+   "frame": 965,
+   "matched": true,
+   "word": "टावर"
+  },
+  "watt": {
+   "t": 35.58,
+   "frame": 1067,
+   "matched": "manual",
+   "word": "ज़ीरो"
+  },
+  "down": {
+   "t": 36.96,
+   "frame": 1109,
+   "matched": true,
+   "word": "मम्मी"
+  },
+  "uplink": {
+   "t": 39.32,
+   "frame": 1180,
+   "matched": true,
+   "word": "तुम्हारी"
+  },
+  "design": {
+   "t": 41.86,
+   "frame": 1256,
+   "matched": true,
+   "word": "कॉल"
+  },
+  "opt1": {
+   "t": 44.8,
+   "frame": 1344,
+   "matched": true,
+   "word": "हर"
+  },
+  "opt2": {
+   "t": 49.16,
+   "frame": 1475,
+   "matched": true,
+   "word": "ख़ाली"
+  },
+  "hello2": {
+   "t": 53.52,
+   "frame": 1606,
+   "matched": true,
+   "word": "दो"
+  },
+  "count": {
+   "t": 57.74,
+   "frame": 1732,
+   "matched": true,
+   "word": "लगातार"
+  },
+  "timer": {
+   "t": 60.0,
+   "frame": 1800,
+   "matched": true,
+   "word": "टाइमर"
+  },
+  "recover": {
+   "t": 61.46,
+   "frame": 1844,
+   "matched": true,
+   "word": "लौट"
+  },
+  "fail": {
+   "t": 64.7,
+   "frame": 1941,
+   "matched": true,
+   "word": "लिंक"
+  },
+  "rlf": {
+   "t": 66.72,
+   "frame": 2002,
+   "matched": "manual",
+   "word": "radio"
+  },
+  "reconnect": {
+   "t": 70.28,
+   "frame": 2108,
+   "matched": true,
+   "word": "नया"
+  },
+  "doorsopen": {
+   "t": 73.1,
+   "frame": 2193,
+   "matched": true,
+   "word": "खुला,"
+  },
+  "saved": {
+   "t": 74.06,
+   "frame": 2222,
+   "matched": true,
+   "word": "बच"
+  },
+  "tips": {
+   "t": 75.77,
+   "frame": 2273,
+   "matched": "splice-math",
+   "word": "पाँच"
+  },
+  "keyword": {
+   "t": 78.83,
+   "frame": 2365,
+   "matched": "splice-math",
+   "word": "SIGNAL."
+  },
+  "brand": {
+   "t": 81.82,
+   "frame": 2455,
+   "matched": "splice-math",
+   "word": "This"
+  }
+ },
+ "beats": {
+  "b1": {
+   "t": 0.0,
+   "frame": 0,
+   "matched": true,
+   "word": "लिफ़्ट"
+  },
+  "b2": {
+   "t": 13.32,
+   "frame": 400,
+   "matched": true,
+   "word": "सबको"
+  },
+  "b3": {
+   "t": 20.78,
+   "frame": 623,
+   "matched": true,
+   "word": "पहले,"
+  },
+  "b5": {
+   "t": 29.66,
+   "frame": 890,
+   "matched": true,
+   "word": "और"
+  },
+  "b6": {
+   "t": 40.92,
+   "frame": 1228,
+   "matched": true,
+   "word": "तो"
+  },
+  "b7": {
+   "t": 50.62,
+   "frame": 1519,
+   "matched": true,
+   "word": "इसलिए"
+  },
+  "b8": {
+   "t": 67.94,
+   "frame": 2038,
+   "matched": true,
+   "word": "पर"
+  },
+  "b12": {
+   "t": 75.77,
+   "frame": 2273,
+   "matched": "splice-math",
+   "word": "पाँच"
+  },
+  "sign": {
+   "t": 81.82,
+   "frame": 2455,
+   "matched": "splice-math",
+   "word": "This"
+  }
+ }
+}

@@ -1,0 +1,107 @@
+1
+00:00:00,000 --> 00:00:01,270
+Airport pe laptop bahar kyun?
+
+2
+00:00:01,785 --> 00:00:04,021
+Kyunki laptop ke neeche, X-ray andha hai.
+
+3
+00:00:04,473 --> 00:00:07,091
+Screen pe bag orange, green, blue mein chamakta hai.
+
+4
+00:00:07,546 --> 00:00:09,321
+Par laptop ke neeche — sab kaala.
+
+5
+00:00:09,838 --> 00:00:11,961
+Aur naye airports pe ye rule khatam ho raha hai.
+
+6
+00:00:12,435 --> 00:00:15,810
+Pehle samjho, machine ko kaise pata ki kya plastic hai, kya metal?
+
+7
+00:00:16,246 --> 00:00:18,075
+Ise kehte hain Dual-Energy X-ray.
+
+8
+00:00:18,434 --> 00:00:20,651
+Do beams, ek kamzor, ek tez.
+
+9
+00:00:21,013 --> 00:00:23,954
+Jo cheez jitna rokti hai, uska ratio material bata deta hai.
+
+10
+00:00:24,374 --> 00:00:28,251
+Orange matlab organic — khaana, plastic, aur zyadatar explosives bhi.
+
+11
+00:00:28,669 --> 00:00:30,569
+Green matlab mixed, jaise glass.
+
+12
+00:00:30,879 --> 00:00:33,078
+Blue matlab metal — chaabi, blade.
+
+13
+00:00:33,472 --> 00:00:34,589
+Par yahan ek problem hai.
+
+14
+00:00:34,961 --> 00:00:36,385
+Machine ek hi angle se dekhti hai.
+
+15
+00:00:36,779 --> 00:00:39,572
+Upar se neeche tak sab, ek flat image mein dab jaata hai.
+
+16
+00:00:40,046 --> 00:00:41,175
+Ab laptop ko khol ke dekho.
+
+17
+00:00:41,571 --> 00:00:43,407
+Sabse neeche lithium battery ke cells.
+
+18
+00:00:43,719 --> 00:00:46,515
+Upar copper se bhara motherboard, heat pipe aur fan.
+
+19
+00:00:46,927 --> 00:00:48,696
+Aur sab ke upar aluminium ki body.
+
+20
+00:00:49,127 --> 00:00:52,634
+Teen layer metal, ek ke upar ek — X-ray ke liye ye deewar hai.
+
+21
+00:00:52,984 --> 00:00:55,550
+Uske neeche jo bhi rakha ho, uski parchhai mein gayab.
+
+22
+00:00:55,913 --> 00:00:59,517
+Isliye laptop alag tray mein — taaki bag bhi saaf dikhe, aur laptop bhi.
+
+23
+00:00:59,996 --> 00:01:01,188
+Toh naye airports pe kya badla?
+
+24
+00:01:01,567 --> 00:01:05,260
+CT scanner bag ke chaaron taraf ghoomkar, uska 3D model bana deta hai.
+
+25
+00:01:05,618 --> 00:01:09,227
+Officer screen pe bag ghuma sakta hai, aur laptop ko virtually hata sakta hai.
+
+26
+00:01:09,631 --> 00:01:11,797
+Matlab bag ab machine kholti hai, tum nahi.
+
+27
+00:01:12,189 --> 00:01:14,623
+Par jab tak purani machine hai, sawaal wahi rahega —

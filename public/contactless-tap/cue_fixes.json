@@ -1,0 +1,22 @@
+{
+ "_note": "Manual cue times (s) for interpolated cues, read from words.json of voiceover.mp3 (x1.1; = x1.2 times * 1.2/1.1). Re-apply after any re-align.",
+ "cues": {
+  "nopin": 0.79,
+  "coil": 15.1,
+  "field": 17.41,
+  "term1": 22.28,
+  "fourcm": 24.5,
+  "random": 32.79,
+  "code": 36.35,
+  "term2": 39.53,
+  "collision": 52.93,
+  "lock4": 54.41,
+  "rbi": 61.51,
+  "cap": 62.33,
+  "prize": 65.96,
+  "otp": 69.49
+ },
+ "beats": {
+  "b5": 54.41
+ }
+}

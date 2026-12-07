@@ -1,0 +1,99 @@
+1
+00:00:00,000 --> 00:00:02,735
+Tank full hote hi nozzle khud ruk jaata hai — kaise?
+
+2
+00:00:03,337 --> 00:00:04,156
+Andar koi sensor nahi.
+
+3
+00:00:04,610 --> 00:00:06,179
+Na chip, na wire, na battery.
+
+4
+00:00:06,748 --> 00:00:07,691
+Nozzle ko khol ke dekho.
+
+5
+00:00:08,322 --> 00:00:10,522
+Andar petrol ka raasta achanak patla ho jaata hai.
+
+6
+00:00:11,133 --> 00:00:14,265
+Patle raaste mein petrol tez bhaagta hai, aur pressure gir jaata hai.
+
+7
+00:00:14,875 --> 00:00:16,350
+Ise kehte hain Venturi effect.
+
+8
+00:00:16,894 --> 00:00:18,799
+Yahan ek khinchaav banta hai — vacuum.
+
+9
+00:00:19,340 --> 00:00:20,730
+Par ye vacuum kuch kheenchta kyun nahi?
+
+10
+00:00:21,361 --> 00:00:24,379
+Yahan se ek patli si air tube, nozzle ki nok tak jaati hai.
+
+11
+00:00:24,912 --> 00:00:26,468
+Nok pe ek chhota sa chhed hai.
+
+12
+00:00:26,977 --> 00:00:29,330
+Usse hawa aati rehti hai, aur vacuum bharta rehta hai.
+
+13
+00:00:29,925 --> 00:00:32,130
+Jab tak chhed khula hai, petrol behta rehta hai.
+
+14
+00:00:32,712 --> 00:00:33,837
+Ab asli khel dekho.
+
+15
+00:00:34,357 --> 00:00:38,360
+Tank bharta hai, petrol neck tak chadhta hai, aur nok ka chhed doob jaata hai.
+
+16
+00:00:38,773 --> 00:00:39,440
+Hawa band.
+
+17
+00:00:39,910 --> 00:00:41,551
+Vacuum ek pal mein badh jaata hai.
+
+18
+00:00:41,973 --> 00:00:46,443
+Wo rubber diaphragm ko kheench leta hai, latch chhoot jaata hai, aur spring valve band kar deta hai.
+
+19
+00:00:46,899 --> 00:00:47,858
+Wahi hai click.
+
+20
+00:00:48,319 --> 00:00:50,544
+Isiliye kabhi kabhi adhe tank pe bhi click ho jaata hai.
+
+21
+00:00:51,009 --> 00:00:52,734
+Jhaag uchhal kar chhed dhak deta hai.
+
+22
+00:00:53,199 --> 00:00:54,671
+Nozzle ko lagta hai, tank full.
+
+23
+00:00:55,095 --> 00:00:56,655
+Matlab nozzle petrol nahi dekhta.
+
+24
+00:00:57,047 --> 00:00:58,993
+Wo bas apni saans rukne ka intezaar karta hai.
+
+25
+00:00:59,514 --> 00:01:01,177
+Isiliye bina kisi sensor ke —

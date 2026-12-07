@@ -1,0 +1,91 @@
+1
+00:00:00,000 --> 00:00:03,923
+Same ball, same Hawk-Eye — ek baar OUT, ek baar NOT OUT.
+
+2
+00:00:04,422 --> 00:00:07,268
+Faisla ball ne nahi, umpire ki ungli ne kiya.
+
+3
+00:00:07,801 --> 00:00:08,094
+Kaise?
+
+4
+00:00:08,581 --> 00:00:10,328
+Yahin aata hai Umpire's Call.
+
+5
+00:00:10,921 --> 00:00:12,988
+Hawk-Eye ball ko sirf pad tak dekhta hai.
+
+6
+00:00:13,476 --> 00:00:15,449
+Uske baad ka raasta — prediction.
+
+7
+00:00:15,927 --> 00:00:18,206
+Aur har prediction mein thodi galti hoti hai.
+
+8
+00:00:18,726 --> 00:00:20,396
+Average lagbhag do millimeter.
+
+9
+00:00:20,918 --> 00:00:22,763
+Ab stumps ke around ek zone socho.
+
+10
+00:00:23,282 --> 00:00:25,727
+Ball ka aadha se zyada hissa zone mein laga?
+
+11
+00:00:26,056 --> 00:00:26,817
+Seedha OUT.
+
+12
+00:00:27,230 --> 00:00:28,744
+Ball zone ko bilkul miss kare?
+
+13
+00:00:29,198 --> 00:00:30,209
+Seedha NOT OUT.
+
+14
+00:00:30,689 --> 00:00:32,469
+Lekin asli twist beech mein hai.
+
+15
+00:00:32,988 --> 00:00:35,624
+Ball zone ko chhoo rahi hai, par aadhe se kam?
+
+16
+00:00:36,085 --> 00:00:39,233
+Wahan do millimeter ki galti bhi faisla palat sakti hai.
+
+17
+00:00:39,677 --> 00:00:44,045
+Isliye machine wahan faisla nahi karti — field umpire ka faisla wahi rehta hai.
+
+18
+00:00:44,541 --> 00:00:46,502
+Umpire ne OUT diya tha, toh OUT.
+
+19
+00:00:46,874 --> 00:00:49,535
+NOT OUT diya tha, toh NOT OUT.
+
+20
+00:00:49,663 --> 00:00:51,338
+Yahi rule pad pe impact ke liye bhi lagta hai.
+
+21
+00:00:51,803 --> 00:00:52,532
+Aur ek badlaav.
+
+22
+00:00:52,959 --> 00:00:56,922
+Pehle zone bails ke neeche tak tha — ab bails ke top tak.
+
+23
+00:00:57,374 --> 00:01:00,780
+Toh do millimeter pe faisla — machine ka, ya umpire ka?

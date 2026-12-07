@@ -1,0 +1,1430 @@
+[
+ {
+  "text": "Mineral",
+  "startMs": 0,
+  "endMs": 492,
+  "timestampMs": 246,
+  "confidence": null
+ },
+ {
+  "text": " sunscreen",
+  "startMs": 492,
+  "endMs": 820,
+  "timestampMs": 656,
+  "confidence": null
+ },
+ {
+  "text": " bounces",
+  "startMs": 820,
+  "endMs": 1147,
+  "timestampMs": 984,
+  "confidence": null
+ },
+ {
+  "text": " UV",
+  "startMs": 1147,
+  "endMs": 1475,
+  "timestampMs": 1311,
+  "confidence": null
+ },
+ {
+  "text": " away",
+  "startMs": 1475,
+  "endMs": 1803,
+  "timestampMs": 1639,
+  "confidence": null
+ },
+ {
+  "text": " like",
+  "startMs": 1803,
+  "endMs": 2131,
+  "timestampMs": 1967,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 2131,
+  "endMs": 2295,
+  "timestampMs": 2213,
+  "confidence": null
+ },
+ {
+  "text": " mirror?",
+  "startMs": 2295,
+  "endMs": 2623,
+  "timestampMs": 2459,
+  "confidence": null
+ },
+ {
+  "text": " That's",
+  "startMs": 3203,
+  "endMs": 3462,
+  "timestampMs": 3332,
+  "confidence": null
+ },
+ {
+  "text": " only",
+  "startMs": 3462,
+  "endMs": 3981,
+  "timestampMs": 3722,
+  "confidence": null
+ },
+ {
+  "text": " half",
+  "startMs": 3981,
+  "endMs": 4241,
+  "timestampMs": 4111,
+  "confidence": null
+ },
+ {
+  "text": " true.",
+  "startMs": 4241,
+  "endMs": 4500,
+  "timestampMs": 4370,
+  "confidence": null
+ },
+ {
+  "text": " And",
+  "startMs": 4934,
+  "endMs": 5115,
+  "timestampMs": 5024,
+  "confidence": null
+ },
+ {
+  "text": " chemical",
+  "startMs": 5115,
+  "endMs": 5657,
+  "timestampMs": 5386,
+  "confidence": null
+ },
+ {
+  "text": " sunscreen?",
+  "startMs": 5657,
+  "endMs": 6019,
+  "timestampMs": 5838,
+  "confidence": null
+ },
+ {
+  "text": " It",
+  "startMs": 6454,
+  "endMs": 6648,
+  "timestampMs": 6551,
+  "confidence": null
+ },
+ {
+  "text": " catches",
+  "startMs": 6648,
+  "endMs": 7036,
+  "timestampMs": 6842,
+  "confidence": null
+ },
+ {
+  "text": " UV",
+  "startMs": 7036,
+  "endMs": 7424,
+  "timestampMs": 7230,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 7424,
+  "endMs": 7617,
+  "timestampMs": 7521,
+  "confidence": null
+ },
+ {
+  "text": " turns",
+  "startMs": 7617,
+  "endMs": 7811,
+  "timestampMs": 7714,
+  "confidence": null
+ },
+ {
+  "text": " it",
+  "startMs": 7811,
+  "endMs": 8005,
+  "timestampMs": 7908,
+  "confidence": null
+ },
+ {
+  "text": " into",
+  "startMs": 8005,
+  "endMs": 8393,
+  "timestampMs": 8199,
+  "confidence": null
+ },
+ {
+  "text": " heat.",
+  "startMs": 8393,
+  "endMs": 8587,
+  "timestampMs": 8490,
+  "confidence": null
+ },
+ {
+  "text": " How?",
+  "startMs": 9031,
+  "endMs": 9292,
+  "timestampMs": 9162,
+  "confidence": null
+ },
+ {
+  "text": " Sunlight",
+  "startMs": 9819,
+  "endMs": 10101,
+  "timestampMs": 9960,
+  "confidence": null
+ },
+ {
+  "text": " fires",
+  "startMs": 10101,
+  "endMs": 10383,
+  "timestampMs": 10242,
+  "confidence": null
+ },
+ {
+  "text": " tiny",
+  "startMs": 10383,
+  "endMs": 10665,
+  "timestampMs": 10524,
+  "confidence": null
+ },
+ {
+  "text": " packets",
+  "startMs": 10766,
+  "endMs": 11124,
+  "timestampMs": 10945,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 11124,
+  "endMs": 11302,
+  "timestampMs": 11213,
+  "confidence": null
+ },
+ {
+  "text": " energy",
+  "startMs": 11302,
+  "endMs": 11839,
+  "timestampMs": 11571,
+  "confidence": null
+ },
+ {
+  "text": " at",
+  "startMs": 11839,
+  "endMs": 12018,
+  "timestampMs": 11929,
+  "confidence": null
+ },
+ {
+  "text": " your",
+  "startMs": 12018,
+  "endMs": 12197,
+  "timestampMs": 12107,
+  "confidence": null
+ },
+ {
+  "text": " skin.",
+  "startMs": 12197,
+  "endMs": 12376,
+  "timestampMs": 12286,
+  "confidence": null
+ },
+ {
+  "text": " Photons.",
+  "startMs": 12759,
+  "endMs": 13342,
+  "timestampMs": 13051,
+  "confidence": null
+ },
+ {
+  "text": " UVB",
+  "startMs": 13699,
+  "endMs": 14319,
+  "timestampMs": 14009,
+  "confidence": null
+ },
+ {
+  "text": " hits",
+  "startMs": 14319,
+  "endMs": 14525,
+  "timestampMs": 14422,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 14525,
+  "endMs": 14731,
+  "timestampMs": 14628,
+  "confidence": null
+ },
+ {
+  "text": " top",
+  "startMs": 14731,
+  "endMs": 14938,
+  "timestampMs": 14835,
+  "confidence": null
+ },
+ {
+  "text": " layer.",
+  "startMs": 14938,
+  "endMs": 15144,
+  "timestampMs": 15041,
+  "confidence": null
+ },
+ {
+  "text": " That's",
+  "startMs": 15530,
+  "endMs": 15835,
+  "timestampMs": 15683,
+  "confidence": null
+ },
+ {
+  "text": " sunburn.",
+  "startMs": 15835,
+  "endMs": 16446,
+  "timestampMs": 16141,
+  "confidence": null
+ },
+ {
+  "text": " UVA",
+  "startMs": 16828,
+  "endMs": 17513,
+  "timestampMs": 17171,
+  "confidence": null
+ },
+ {
+  "text": " goes",
+  "startMs": 17513,
+  "endMs": 17741,
+  "timestampMs": 17627,
+  "confidence": null
+ },
+ {
+  "text": " deeper,",
+  "startMs": 17741,
+  "endMs": 18198,
+  "timestampMs": 17969,
+  "confidence": null
+ },
+ {
+  "text": " breaks",
+  "startMs": 18455,
+  "endMs": 18654,
+  "timestampMs": 18555,
+  "confidence": null
+ },
+ {
+  "text": " down",
+  "startMs": 18654,
+  "endMs": 18853,
+  "timestampMs": 18753,
+  "confidence": null
+ },
+ {
+  "text": " collagen.",
+  "startMs": 18853,
+  "endMs": 19449,
+  "timestampMs": 19151,
+  "confidence": null
+ },
+ {
+  "text": " That's",
+  "startMs": 19754,
+  "endMs": 20037,
+  "timestampMs": 19896,
+  "confidence": null
+ },
+ {
+  "text": " tan",
+  "startMs": 20037,
+  "endMs": 20319,
+  "timestampMs": 20178,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 20319,
+  "endMs": 20602,
+  "timestampMs": 20460,
+  "confidence": null
+ },
+ {
+  "text": " wrinkles.",
+  "startMs": 20602,
+  "endMs": 21167,
+  "timestampMs": 20884,
+  "confidence": null
+ },
+ {
+  "text": " Now,",
+  "startMs": 21568,
+  "endMs": 21963,
+  "timestampMs": 21765,
+  "confidence": null
+ },
+ {
+  "text": " enter",
+  "startMs": 22104,
+  "endMs": 22510,
+  "timestampMs": 22307,
+  "confidence": null
+ },
+ {
+  "text": " sunscreen.",
+  "startMs": 22510,
+  "endMs": 22916,
+  "timestampMs": 22713,
+  "confidence": null
+ },
+ {
+  "text": " Chemical",
+  "startMs": 23335,
+  "endMs": 23784,
+  "timestampMs": 23559,
+  "confidence": null
+ },
+ {
+  "text": " sunscreens",
+  "startMs": 23784,
+  "endMs": 24082,
+  "timestampMs": 23933,
+  "confidence": null
+ },
+ {
+  "text": " use",
+  "startMs": 24082,
+  "endMs": 24381,
+  "timestampMs": 24232,
+  "confidence": null
+ },
+ {
+  "text": " molecules",
+  "startMs": 24381,
+  "endMs": 24979,
+  "timestampMs": 24680,
+  "confidence": null
+ },
+ {
+  "text": " like",
+  "startMs": 24979,
+  "endMs": 25277,
+  "timestampMs": 25128,
+  "confidence": null
+ },
+ {
+  "text": " avobenzone.",
+  "startMs": 25277,
+  "endMs": 26024,
+  "timestampMs": 25651,
+  "confidence": null
+ },
+ {
+  "text": " A",
+  "startMs": 26353,
+  "endMs": 26510,
+  "timestampMs": 26431,
+  "confidence": null
+ },
+ {
+  "text": " photon",
+  "startMs": 26510,
+  "endMs": 26824,
+  "timestampMs": 26667,
+  "confidence": null
+ },
+ {
+  "text": " slams",
+  "startMs": 26824,
+  "endMs": 26981,
+  "timestampMs": 26902,
+  "confidence": null
+ },
+ {
+  "text": " into",
+  "startMs": 26981,
+  "endMs": 27295,
+  "timestampMs": 27138,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 27295,
+  "endMs": 27452,
+  "timestampMs": 27373,
+  "confidence": null
+ },
+ {
+  "text": " molecule,",
+  "startMs": 27452,
+  "endMs": 28079,
+  "timestampMs": 27765,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 28079,
+  "endMs": 28236,
+  "timestampMs": 28158,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 28236,
+  "endMs": 28393,
+  "timestampMs": 28315,
+  "confidence": null
+ },
+ {
+  "text": " molecule",
+  "startMs": 28393,
+  "endMs": 29021,
+  "timestampMs": 28707,
+  "confidence": null
+ },
+ {
+  "text": " soaks",
+  "startMs": 29021,
+  "endMs": 29178,
+  "timestampMs": 29100,
+  "confidence": null
+ },
+ {
+  "text": " up",
+  "startMs": 29178,
+  "endMs": 29335,
+  "timestampMs": 29257,
+  "confidence": null
+ },
+ {
+  "text": " its",
+  "startMs": 29335,
+  "endMs": 29492,
+  "timestampMs": 29414,
+  "confidence": null
+ },
+ {
+  "text": " energy,",
+  "startMs": 29492,
+  "endMs": 29963,
+  "timestampMs": 29728,
+  "confidence": null
+ },
+ {
+  "text": " like",
+  "startMs": 30176,
+  "endMs": 30436,
+  "timestampMs": 30306,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 30436,
+  "endMs": 30567,
+  "timestampMs": 30501,
+  "confidence": null
+ },
+ {
+  "text": " sponge.",
+  "startMs": 30567,
+  "endMs": 30827,
+  "timestampMs": 30697,
+  "confidence": null
+ },
+ {
+  "text": " Then",
+  "startMs": 31142,
+  "endMs": 31328,
+  "timestampMs": 31235,
+  "confidence": null
+ },
+ {
+  "text": " it",
+  "startMs": 31328,
+  "endMs": 31514,
+  "timestampMs": 31421,
+  "confidence": null
+ },
+ {
+  "text": " lets",
+  "startMs": 31514,
+  "endMs": 31700,
+  "timestampMs": 31607,
+  "confidence": null
+ },
+ {
+  "text": " that",
+  "startMs": 31700,
+  "endMs": 31885,
+  "timestampMs": 31793,
+  "confidence": null
+ },
+ {
+  "text": " energy",
+  "startMs": 31885,
+  "endMs": 32443,
+  "timestampMs": 32164,
+  "confidence": null
+ },
+ {
+  "text": " go",
+  "startMs": 32443,
+  "endMs": 32628,
+  "timestampMs": 32536,
+  "confidence": null
+ },
+ {
+  "text": " as",
+  "startMs": 32628,
+  "endMs": 32814,
+  "timestampMs": 32721,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 32814,
+  "endMs": 33000,
+  "timestampMs": 32907,
+  "confidence": null
+ },
+ {
+  "text": " tiny",
+  "startMs": 33000,
+  "endMs": 33533,
+  "timestampMs": 33266,
+  "confidence": null
+ },
+ {
+  "text": " bit",
+  "startMs": 33533,
+  "endMs": 33718,
+  "timestampMs": 33626,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 33718,
+  "endMs": 33904,
+  "timestampMs": 33811,
+  "confidence": null
+ },
+ {
+  "text": " heat.",
+  "startMs": 33904,
+  "endMs": 34090,
+  "timestampMs": 33997,
+  "confidence": null
+ },
+ {
+  "text": " So",
+  "startMs": 34360,
+  "endMs": 34553,
+  "timestampMs": 34457,
+  "confidence": null
+ },
+ {
+  "text": " little,",
+  "startMs": 34553,
+  "endMs": 34938,
+  "timestampMs": 34745,
+  "confidence": null
+ },
+ {
+  "text": " you'll",
+  "startMs": 35143,
+  "endMs": 35320,
+  "timestampMs": 35232,
+  "confidence": null
+ },
+ {
+  "text": " never",
+  "startMs": 35320,
+  "endMs": 35676,
+  "timestampMs": 35498,
+  "confidence": null
+ },
+ {
+  "text": " feel",
+  "startMs": 35676,
+  "endMs": 35853,
+  "timestampMs": 35764,
+  "confidence": null
+ },
+ {
+  "text": " it.",
+  "startMs": 35853,
+  "endMs": 36031,
+  "timestampMs": 35942,
+  "confidence": null
+ },
+ {
+  "text": " But",
+  "startMs": 36550,
+  "endMs": 36756,
+  "timestampMs": 36653,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 36756,
+  "endMs": 36962,
+  "timestampMs": 36859,
+  "confidence": null
+ },
+ {
+  "text": " real",
+  "startMs": 36962,
+  "endMs": 37168,
+  "timestampMs": 37065,
+  "confidence": null
+ },
+ {
+  "text": " twist",
+  "startMs": 37168,
+  "endMs": 37374,
+  "timestampMs": 37271,
+  "confidence": null
+ },
+ {
+  "text": " is",
+  "startMs": 37374,
+  "endMs": 37580,
+  "timestampMs": 37477,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 37580,
+  "endMs": 37786,
+  "timestampMs": 37683,
+  "confidence": null
+ },
+ {
+  "text": " mineral",
+  "startMs": 37786,
+  "endMs": 38404,
+  "timestampMs": 38095,
+  "confidence": null
+ },
+ {
+  "text": " sunscreen.",
+  "startMs": 38404,
+  "endMs": 38816,
+  "timestampMs": 38610,
+  "confidence": null
+ },
+ {
+  "text": " Mineral",
+  "startMs": 39193,
+  "endMs": 39723,
+  "timestampMs": 39458,
+  "confidence": null
+ },
+ {
+  "text": " sunscreen",
+  "startMs": 39723,
+  "endMs": 40077,
+  "timestampMs": 39900,
+  "confidence": null
+ },
+ {
+  "text": " uses",
+  "startMs": 40077,
+  "endMs": 40430,
+  "timestampMs": 40254,
+  "confidence": null
+ },
+ {
+  "text": " tiny",
+  "startMs": 40430,
+  "endMs": 40784,
+  "timestampMs": 40607,
+  "confidence": null
+ },
+ {
+  "text": " particles",
+  "startMs": 40784,
+  "endMs": 41314,
+  "timestampMs": 41049,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 41314,
+  "endMs": 41491,
+  "timestampMs": 41402,
+  "confidence": null
+ },
+ {
+  "text": " zinc",
+  "startMs": 41491,
+  "endMs": 41668,
+  "timestampMs": 41579,
+  "confidence": null
+ },
+ {
+  "text": " oxide.",
+  "startMs": 41668,
+  "endMs": 42198,
+  "timestampMs": 41933,
+  "confidence": null
+ },
+ {
+  "text": " Everyone",
+  "startMs": 42582,
+  "endMs": 43136,
+  "timestampMs": 42859,
+  "confidence": null
+ },
+ {
+  "text": " thinks",
+  "startMs": 43136,
+  "endMs": 43275,
+  "timestampMs": 43205,
+  "confidence": null
+ },
+ {
+  "text": " they're",
+  "startMs": 43275,
+  "endMs": 43552,
+  "timestampMs": 43413,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 43552,
+  "endMs": 43691,
+  "timestampMs": 43621,
+  "confidence": null
+ },
+ {
+  "text": " shield.",
+  "startMs": 43691,
+  "endMs": 43829,
+  "timestampMs": 43760,
+  "confidence": null
+ },
+ {
+  "text": " UV",
+  "startMs": 44164,
+  "endMs": 44639,
+  "timestampMs": 44401,
+  "confidence": null
+ },
+ {
+  "text": " hits,",
+  "startMs": 44639,
+  "endMs": 44876,
+  "timestampMs": 44757,
+  "confidence": null
+ },
+ {
+  "text": " UV",
+  "startMs": 45064,
+  "endMs": 45500,
+  "timestampMs": 45282,
+  "confidence": null
+ },
+ {
+  "text": " bounces.",
+  "startMs": 45500,
+  "endMs": 45936,
+  "timestampMs": 45718,
+  "confidence": null
+ },
+ {
+  "text": " Research",
+  "startMs": 46297,
+  "endMs": 46739,
+  "timestampMs": 46518,
+  "confidence": null
+ },
+ {
+  "text": " says",
+  "startMs": 46739,
+  "endMs": 46959,
+  "timestampMs": 46849,
+  "confidence": null
+ },
+ {
+  "text": " only",
+  "startMs": 46959,
+  "endMs": 47400,
+  "timestampMs": 47180,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 47400,
+  "endMs": 47621,
+  "timestampMs": 47511,
+  "confidence": null
+ },
+ {
+  "text": " small",
+  "startMs": 47621,
+  "endMs": 47842,
+  "timestampMs": 47731,
+  "confidence": null
+ },
+ {
+  "text": " fraction",
+  "startMs": 47842,
+  "endMs": 48283,
+  "timestampMs": 48062,
+  "confidence": null
+ },
+ {
+  "text": " actually",
+  "startMs": 48283,
+  "endMs": 48945,
+  "timestampMs": 48614,
+  "confidence": null
+ },
+ {
+  "text": " bounces.",
+  "startMs": 48945,
+  "endMs": 49386,
+  "timestampMs": 49165,
+  "confidence": null
+ },
+ {
+  "text": " Zinc",
+  "startMs": 49705,
+  "endMs": 49994,
+  "timestampMs": 49850,
+  "confidence": null
+ },
+ {
+  "text": " oxide",
+  "startMs": 49994,
+  "endMs": 50859,
+  "timestampMs": 50427,
+  "confidence": null
+ },
+ {
+  "text": " absorbs",
+  "startMs": 50859,
+  "endMs": 51436,
+  "timestampMs": 51148,
+  "confidence": null
+ },
+ {
+  "text": " most",
+  "startMs": 51436,
+  "endMs": 51725,
+  "timestampMs": 51581,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 51725,
+  "endMs": 52013,
+  "timestampMs": 51869,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 52196,
+  "endMs": 52482,
+  "timestampMs": 52339,
+  "confidence": null
+ },
+ {
+  "text": " UV",
+  "startMs": 52482,
+  "endMs": 53056,
+  "timestampMs": 52769,
+  "confidence": null
+ },
+ {
+  "text": " too,",
+  "startMs": 53056,
+  "endMs": 53342,
+  "timestampMs": 53199,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 53620,
+  "endMs": 53829,
+  "timestampMs": 53725,
+  "confidence": null
+ },
+ {
+  "text": " turns",
+  "startMs": 53829,
+  "endMs": 54038,
+  "timestampMs": 53934,
+  "confidence": null
+ },
+ {
+  "text": " it",
+  "startMs": 54038,
+  "endMs": 54248,
+  "timestampMs": 54143,
+  "confidence": null
+ },
+ {
+  "text": " into",
+  "startMs": 54248,
+  "endMs": 54666,
+  "timestampMs": 54457,
+  "confidence": null
+ },
+ {
+  "text": " heat.",
+  "startMs": 54666,
+  "endMs": 54875,
+  "timestampMs": 54771,
+  "confidence": null
+ },
+ {
+  "text": " Just",
+  "startMs": 55248,
+  "endMs": 55415,
+  "timestampMs": 55331,
+  "confidence": null
+ },
+ {
+  "text": " like",
+  "startMs": 55415,
+  "endMs": 55749,
+  "timestampMs": 55582,
+  "confidence": null
+ },
+ {
+  "text": " chemical",
+  "startMs": 55749,
+  "endMs": 56363,
+  "timestampMs": 56056,
+  "confidence": null
+ },
+ {
+  "text": " filters.",
+  "startMs": 56363,
+  "endMs": 56697,
+  "timestampMs": 56530,
+  "confidence": null
+ },
+ {
+  "text": " So",
+  "startMs": 57045,
+  "endMs": 57242,
+  "timestampMs": 57143,
+  "confidence": null
+ },
+ {
+  "text": " why",
+  "startMs": 57242,
+  "endMs": 57439,
+  "timestampMs": 57340,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 57439,
+  "endMs": 57636,
+  "timestampMs": 57537,
+  "confidence": null
+ },
+ {
+  "text": " white",
+  "startMs": 57636,
+  "endMs": 58030,
+  "timestampMs": 57833,
+  "confidence": null
+ },
+ {
+  "text": " cast?",
+  "startMs": 58030,
+  "endMs": 58227,
+  "timestampMs": 58128,
+  "confidence": null
+ },
+ {
+  "text": " These",
+  "startMs": 58227,
+  "endMs": 58620,
+  "timestampMs": 58424,
+  "confidence": null
+ },
+ {
+  "text": " particles",
+  "startMs": 58620,
+  "endMs": 59492,
+  "timestampMs": 59056,
+  "confidence": null
+ },
+ {
+  "text": " scatter",
+  "startMs": 59492,
+  "endMs": 59886,
+  "timestampMs": 59689,
+  "confidence": null
+ },
+ {
+  "text": " visible",
+  "startMs": 59886,
+  "endMs": 60476,
+  "timestampMs": 60181,
+  "confidence": null
+ },
+ {
+  "text": " light.",
+  "startMs": 60476,
+  "endMs": 60673,
+  "timestampMs": 60575,
+  "confidence": null
+ },
+ {
+  "text": " That's",
+  "startMs": 61089,
+  "endMs": 61319,
+  "timestampMs": 61204,
+  "confidence": null
+ },
+ {
+  "text": " what",
+  "startMs": 61319,
+  "endMs": 61550,
+  "timestampMs": 61435,
+  "confidence": null
+ },
+ {
+  "text": " makes",
+  "startMs": 61550,
+  "endMs": 62259,
+  "timestampMs": 61905,
+  "confidence": null
+ },
+ {
+  "text": " your",
+  "startMs": 62259,
+  "endMs": 62490,
+  "timestampMs": 62374,
+  "confidence": null
+ },
+ {
+  "text": " face",
+  "startMs": 62490,
+  "endMs": 62951,
+  "timestampMs": 62721,
+  "confidence": null
+ },
+ {
+  "text": " look",
+  "startMs": 62951,
+  "endMs": 63182,
+  "timestampMs": 63067,
+  "confidence": null
+ },
+ {
+  "text": " white.",
+  "startMs": 63182,
+  "endMs": 63644,
+  "timestampMs": 63413,
+  "confidence": null
+ },
+ {
+  "text": " If",
+  "startMs": 64017,
+  "endMs": 64233,
+  "timestampMs": 64125,
+  "confidence": null
+ },
+ {
+  "text": " your",
+  "startMs": 64233,
+  "endMs": 64449,
+  "timestampMs": 64341,
+  "confidence": null
+ },
+ {
+  "text": " skin",
+  "startMs": 64449,
+  "endMs": 64665,
+  "timestampMs": 64557,
+  "confidence": null
+ },
+ {
+  "text": " is",
+  "startMs": 64665,
+  "endMs": 65271,
+  "timestampMs": 64968,
+  "confidence": null
+ },
+ {
+  "text": " sensitive,",
+  "startMs": 65271,
+  "endMs": 66136,
+  "timestampMs": 65703,
+  "confidence": null
+ },
+ {
+  "text": " mineral",
+  "startMs": 66514,
+  "endMs": 67183,
+  "timestampMs": 66849,
+  "confidence": null
+ },
+ {
+  "text": " is",
+  "startMs": 67183,
+  "endMs": 67406,
+  "timestampMs": 67295,
+  "confidence": null
+ },
+ {
+  "text": " usually",
+  "startMs": 67406,
+  "endMs": 68075,
+  "timestampMs": 67741,
+  "confidence": null
+ },
+ {
+  "text": " gentler.",
+  "startMs": 68075,
+  "endMs": 68521,
+  "timestampMs": 68298,
+  "confidence": null
+ },
+ {
+  "text": " But",
+  "startMs": 68521,
+  "endMs": 68744,
+  "timestampMs": 68633,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 68744,
+  "endMs": 68967,
+  "timestampMs": 68856,
+  "confidence": null
+ },
+ {
+  "text": " real",
+  "startMs": 68967,
+  "endMs": 69190,
+  "timestampMs": 69079,
+  "confidence": null
+ },
+ {
+  "text": " difference",
+  "startMs": 69190,
+  "endMs": 70395,
+  "timestampMs": 69792,
+  "confidence": null
+ },
+ {
+  "text": " isn't",
+  "startMs": 70395,
+  "endMs": 70618,
+  "timestampMs": 70506,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 70618,
+  "endMs": 70841,
+  "timestampMs": 70729,
+  "confidence": null
+ },
+ {
+  "text": " filter.",
+  "startMs": 70841,
+  "endMs": 71287,
+  "timestampMs": 71064,
+  "confidence": null
+ },
+ {
+  "text": " It's",
+  "startMs": 71562,
+  "endMs": 71780,
+  "timestampMs": 71671,
+  "confidence": null
+ },
+ {
+  "text": " how",
+  "startMs": 71780,
+  "endMs": 71997,
+  "timestampMs": 71888,
+  "confidence": null
+ },
+ {
+  "text": " much",
+  "startMs": 71997,
+  "endMs": 72215,
+  "timestampMs": 72106,
+  "confidence": null
+ },
+ {
+  "text": " you",
+  "startMs": 72215,
+  "endMs": 72432,
+  "timestampMs": 72324,
+  "confidence": null
+ },
+ {
+  "text": " use.",
+  "startMs": 72432,
+  "endMs": 72867,
+  "timestampMs": 72650,
+  "confidence": null
+ },
+ {
+  "text": " Two",
+  "startMs": 73219,
+  "endMs": 73385,
+  "timestampMs": 73302,
+  "confidence": null
+ },
+ {
+  "text": " finger",
+  "startMs": 73385,
+  "endMs": 73718,
+  "timestampMs": 73552,
+  "confidence": null
+ },
+ {
+  "text": " lengths",
+  "startMs": 73718,
+  "endMs": 73885,
+  "timestampMs": 73802,
+  "confidence": null
+ },
+ {
+  "text": " for",
+  "startMs": 73885,
+  "endMs": 74051,
+  "timestampMs": 73968,
+  "confidence": null
+ },
+ {
+  "text": " your",
+  "startMs": 74051,
+  "endMs": 74218,
+  "timestampMs": 74135,
+  "confidence": null
+ },
+ {
+  "text": " face,",
+  "startMs": 74218,
+  "endMs": 74551,
+  "timestampMs": 74384,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 74673,
+  "endMs": 74869,
+  "timestampMs": 74771,
+  "confidence": null
+ },
+ {
+  "text": " reapply",
+  "startMs": 74869,
+  "endMs": 75262,
+  "timestampMs": 75066,
+  "confidence": null
+ },
+ {
+  "text": " every",
+  "startMs": 75262,
+  "endMs": 75851,
+  "timestampMs": 75557,
+  "confidence": null
+ },
+ {
+  "text": " two",
+  "startMs": 75851,
+  "endMs": 76048,
+  "timestampMs": 75949,
+  "confidence": null
+ },
+ {
+  "text": " hours.",
+  "startMs": 76048,
+  "endMs": 76244,
+  "timestampMs": 76146,
+  "confidence": null
+ },
+ {
+  "text": " So",
+  "startMs": 76635,
+  "endMs": 76842,
+  "timestampMs": 76738,
+  "confidence": null
+ },
+ {
+  "text": " was",
+  "startMs": 76842,
+  "endMs": 77048,
+  "timestampMs": 76945,
+  "confidence": null
+ },
+ {
+  "text": " it",
+  "startMs": 77048,
+  "endMs": 77254,
+  "timestampMs": 77151,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 77254,
+  "endMs": 77461,
+  "timestampMs": 77358,
+  "confidence": null
+ },
+ {
+  "text": " sunscreen",
+  "startMs": 77461,
+  "endMs": 77874,
+  "timestampMs": 77667,
+  "confidence": null
+ },
+ {
+  "text": " that",
+  "startMs": 77874,
+  "endMs": 78080,
+  "timestampMs": 77977,
+  "confidence": null
+ },
+ {
+  "text": " failed",
+  "startMs": 78080,
+  "endMs": 78493,
+  "timestampMs": 78286,
+  "confidence": null
+ },
+ {
+  "text": " you,",
+  "startMs": 78493,
+  "endMs": 78699,
+  "timestampMs": 78596,
+  "confidence": null
+ },
+ {
+  "text": " or",
+  "startMs": 78956,
+  "endMs": 79113,
+  "timestampMs": 79034,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 79113,
+  "endMs": 79270,
+  "timestampMs": 79191,
+  "confidence": null
+ },
+ {
+  "text": " amount?",
+  "startMs": 79270,
+  "endMs": 79584,
+  "timestampMs": 79427,
+  "confidence": null
+ }
+]
